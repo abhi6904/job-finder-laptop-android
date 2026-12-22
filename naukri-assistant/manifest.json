@@ -1,0 +1,29 @@
+
+{
+  "manifest_version": 3,
+  "name": "My Naukri Assistant",
+  "version": "1.0.0",
+  "description": "Helps autofill supported Naukri application forms.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.naukri.com/*",
+    "https://*.naukri.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "My Naukri Assistant"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.naukri.com/*",
+        "https://*.naukri.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
