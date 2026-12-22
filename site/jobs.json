@@ -1,5 +1,24 @@
 {
-  "updated_at": "2026-12-22T06:45:03.260910+00:00",
-  "total_jobs": 0,
-  "jobs": []
+  "updated_at": "2026-12-22T06:50:13.539327+00:00",
+  "total_jobs": 1,
+  "jobs": [
+    {
+      "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
+      "company": "IQ Plus AG",
+      "location": "Winterthur",
+      "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
+      "source": "Arbeitnow",
+      "match_score": 64,
+      "startup_priority_hint": false,
+      "matched_roles": [
+        "test engineer"
+      ],
+      "matched_skills": [
+        "jira"
+      ],
+      "description": "Für unseren Kunden suchen wir einen erfahrenen ICT Test Engineer zur Unterstützung eines bestehenden interdisziplinären BizDevOps-Teams im Bereich der Weiterentwicklung einer Applikation zur Auftragsplanung und Ressourcendisposition. Die Produktentwicklung erfolgt nach dem Scaled Agile Framework (SAFe). Zu Ihren Aufgaben gehören die Planung, Vorbereitung und Durchführung manueller Tests sowie die Erstellung, Pflege und Ausführung von Regressionstests. Sie identifizieren, dokumentieren und verfolgen Fehler in Jira bis zu deren Behebung. In enger Zusammenarbeit mit dem BizDevOps-Team klären Sie Anforderungen, Testdaten und Abnahmekriterien. Weiter führen Sie explorative Tests durch, erstellen Testfälle auf Basis von User Stories und wirken bei der kontinuierlichen Optimierung der Testprozesse und Testdokumentation mit. Der Einsatz erfolgt mit einem Pensum von 80–100%. Nach der Einarbeitung sind wöchentlich 20–40% Homeoffice möglich. Der fixe Teamtag vor Ort ist jeweils am Donnerstag. Muss-Kriterien: Mehrjährige Erfahrung in der Durchführung manueller Tests und Regressionstests Sicherer Umgang mit Test- und Issue-Management-Tools (z. B. Jira, Xray) Erfahrung in der Erstellung und Pflege von Testfällen und Testdokumentationen Erfahrung in der Durchführung von End-to-End-Tests (E2E), auch disziplinübergreifend Erfahrung mit Exploratory Testing und reproduzierbarer Fehleranalyse Gute Kenntnisse agiler Methoden (SAFe) und Erfahrung in der Zusammenarbeit in agilen Teams Ausgeprägte a",
+      "salary": "Not listed",
+      "posted_at": 1797877857
+    }
+  ]
 }
