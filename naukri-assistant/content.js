@@ -1,103 +1,128 @@
 
-function normalize(text) {
-  return (text || "").toLowerCase().replace(/\s+/g, " ").trim();
-}
+// Naukri Login Assistant - Job collection and form assistance
 
-function getFieldLabel(element) {
-  const parts = [
-    element.getAttribute("aria-label"),
-    element.getAttribute("placeholder"),
-    element.name,
-    element.id
-  ];
-
-  if (element.id) {
-    const label = document.querySelector(
-      `label[for="${CSS.escape(element.id)}"]`
-    );
-    if (label) parts.push(label.innerText);
-  }
-
-  const parentLabel = element.closest("label");
-  if (parentLabel) parts.push(parentLabel.innerText);
-
-  return normalize(parts.join(" "));
-}
-
-function fillField(element, value) {
-  if (!value || element.disabled || element.readOnly) return false;
-
-  const prototype = element.tagName === "TEXTAREA"
-    ? HTMLTextAreaElement.prototype
-    : HTMLInputElement.prototype;
-
-  const setter = Object.getOwnPropertyDescriptor(
-    prototype,
-    "value"
-  )?.set;
-
-  if (!setter) return false;
-
-  setter.call(element, value);
-
-  element.dispatchEvent(
-    new Event("input", { bubbles: true })
+function collectNaukriJobs() {
+  const links = document.querySelectorAll(
+    'a[href*="job-listings-"], a[href*="/job-listings/"]'
   );
 
-  element.dispatchEvent(
-    new Event("change", { bubbles: true })
-  );
+  const jobs = [];
 
-  return true;
+  links.forEach(link => {
+    const title = link.innerText.trim();
+    const url = link.href;
+
+    if (!title || title.length < 3) return;
+
+    const card = link.closest(
+      ".srp-jobtuple-wrapper, .cust-job-tuple, article"
+    ) || link.parentElement?.parentElement;
+
+    if (!card) return;
+
+    const details = card.innerText.trim();
+
+    if (!jobs.some(job => job.url === url)) {
+      jobs.push({
+        title,
+        url,
+        details: details.substring(0, 2000),
+        source: "Naukri",
+        status: "Found"
+      });
+    }
+  });
+
+  chrome.storage.local.set({
+    naukriJobs: jobs,
+    naukriJobsUpdated: new Date().toISOString()
+  });
 }
 
-chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
-  if (message.type !== "NAUKRI_ASSISTANT_AUTOFILL") return;
-
-  const data = message.data || {};
-
-  const rules = [
-    [/full.?name|candidate.?name|your.?name|name/, data.name],
-    [/email|e-mail/, data.email],
-    [/mobile|phone|contact.?number|telephone/, data.phone],
-    [/current.?location|city|location/, data.location],
-    [/total.?experience|work.?experience|experience/, data.experience],
-    [/skills|key.?skills|technical.?skills/, data.skills],
-    [/notice.?period|joining.?time|availability/, data.notice]
+// Match application fields using labels, names and placeholders.
+function fillNaukriForm(profile) {
+  const mappings = [
+    ["fullName", ["name", "full name", "candidate name"]],
+    ["email", ["email", "e-mail"]],
+    ["phone", ["phone", "mobile", "contact number"]],
+    ["profileLocation", ["location", "current city"]],
+    ["profileExperience", ["experience", "total experience"]],
+    ["company", ["company", "current employer"]],
+    ["designation", ["designation", "current role"]],
+    ["skills", ["skills", "key skills"]],
+    ["notice", ["notice period"]]
   ];
+
+  const fields = document.querySelectorAll(
+    "input:not([type=password]), textarea"
+  );
 
   let filled = 0;
-  const used = new Set();
 
-  const elements = document.querySelectorAll(
-    "input:not([type=hidden]):not([type=password]), textarea"
-  );
+  fields.forEach(field => {
+    if (field.disabled || field.readOnly) return;
 
-  for (const element of elements) {
-    if (
-      ["file", "submit", "button", "checkbox", "radio"].includes(
-        element.type
-      )
-    ) continue;
+    const searchableText = [
+      field.name,
+      field.id,
+      field.placeholder,
+      field.getAttribute("aria-label"),
+      field.labels ? Array.from(field.labels).map(l => l.innerText).join(" ") : ""
+    ].join(" ").toLowerCase();
 
-    const label = getFieldLabel(element);
+    for (const [profileKey, keywords] of mappings) {
+      const value = profile[profileKey];
 
-    for (const [pattern, value] of rules) {
-      const key = pattern.toString();
+      if (!value) continue;
 
-      if (value && pattern.test(label) && !used.has(key)) {
-        if (fillField(element, value)) {
+      if (keywords.some(keyword => searchableText.includes(keyword))) {
+        const setter = Object.getOwnPropertyDescriptor(
+          field instanceof HTMLTextAreaElement
+            ? HTMLTextAreaElement.prototype
+            : HTMLInputElement.prototype,
+          "value"
+        )?.set;
+
+        if (setter) {
+          setter.call(field, value);
+          field.dispatchEvent(new Event("input", { bubbles: true }));
+          field.dispatchEvent(new Event("change", { bubbles: true }));
           filled++;
-          used.add(key);
         }
+
         break;
       }
     }
-  }
-
-  sendResponse({
-    message: `Filled ${filled} matching field(s). Please review the details.`
   });
 
-  return true;
+  return filled;
+}
+
+// Receive autofill request from the extension popup.
+chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
+  if (message.type === "NAUKRI_ASSISTANT_AUTOFILL") {
+    const filled = fillNaukriForm(message.profile || {});
+
+    sendResponse({
+      success: true,
+      message: `${filled} form fields filled. Please review all details.`
+    });
+  }
 });
+
+// Collect visible listings on job-search pages.
+collectNaukriJobs();
+
+let scanTimer;
+
+const observer = new MutationObserver(() => {
+  clearTimeout(scanTimer);
+  scanTimer = setTimeout(collectNaukriJobs, 1500);
+});
+
+observer.observe(document.body, {
+  childList: true,
+  subtree: true
+});
+
+setTimeout(() => observer.disconnect(), 60000);
