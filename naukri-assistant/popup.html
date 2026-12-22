@@ -1,48 +1,34 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Naukri Login Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naukri Job Assistant</title>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   width: 360px;
-  padding: 15px;
-  margin: 0;
+  padding: 14px;
   font-family: Arial, sans-serif;
   color: #222;
   background: #f7f8fa;
 }
 
-h2 {
-  margin-top: 0;
-  color: #1769aa;
-}
+h2 { margin: 0 0 12px; }
 
 h3 {
-  margin: 0 0 10px;
-  font-size: 16px;
-}
-
-.section {
-  background: white;
-  padding: 12px;
-  margin-top: 14px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  margin: 18px 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #ddd;
 }
 
 label {
   display: block;
   margin-top: 10px;
-  font-size: 13px;
   font-weight: bold;
+  font-size: 12px;
 }
 
 input, select, button {
@@ -66,21 +52,22 @@ button {
   font-weight: bold;
 }
 
-button:hover {
-  background: #0e5088;
-}
-
-.secondary {
-  background: #555;
-}
+button.secondary { background: #4b5563; }
+button.green { background: #18864b; }
 
 #status {
-  padding: 10px;
   margin-top: 12px;
-  background: #eaf2fb;
+  padding: 9px;
+  background: #e9eef5;
   border-radius: 5px;
   font-size: 12px;
   overflow-wrap: anywhere;
+}
+
+.note {
+  font-size: 11px;
+  color: #555;
+  line-height: 1.5;
 }
 </style>
 </head>
@@ -89,16 +76,13 @@ button:hover {
 
 <h2>Naukri Job Assistant</h2>
 
-<div class="section">
 <h3>Job Search Preferences</h3>
 
 <label>Job keywords</label>
-<input id="keywords"
-value="Manual Tester, Manual QA, WMS Validation">
+<input id="keywords" value="Manual Tester, Manual QA, WMS Validation">
 
 <label>Preferred location</label>
-<input id="location"
-value="Gurugram, Delhi NCR, Noida">
+<input id="location" value="Gurugram, Delhi NCR, Noida">
 
 <label>Experience (years)</label>
 <input id="experience" type="number" value="5">
@@ -116,12 +100,10 @@ value="Gurugram, Delhi NCR, Noida">
 
 <button id="save">Save Search Preferences</button>
 <button id="search">Search Jobs on Naukri</button>
-</div>
 
-<div class="section">
 <h3>My Application Profile</h3>
 
-<label>Full name</label>
+<label>Full Name</label>
 <input id="fullName" placeholder="Your full name">
 
 <label>Email</label>
@@ -130,51 +112,49 @@ value="Gurugram, Delhi NCR, Noida">
 <label>Phone</label>
 <input id="phone" type="tel" placeholder="Your phone number">
 
-<label>Current location</label>
+<label>Current Location</label>
 <input id="profileLocation" value="Gurugram">
 
-<label>Total experience</label>
-<input id="profileExperience" value="5 years">
+<label>Experience</label>
+<input id="profileExperience" value="5+ years">
 
-<label>Current company</label>
+<label>Current Company</label>
 <input id="company" value="Grey Orange India Pvt. Ltd.">
 
-<label>Current designation</label>
+<label>Current Designation</label>
 <input id="designation" value="WMS Validation Engineer">
 
 <label>Skills</label>
-<input id="skills"
-value="Manual Testing, WMS Validation, Postman, Linux, Jira">
+<textarea id="skills" rows="3" style="width:100%;margin-top:5px;padding:9px;">Manual Testing, WMS Validation, Postman, API Testing, Linux, Jira, Confluence, AGV Validation</textarea>
 
-<label>Notice period</label>
+<label>Notice Period</label>
 <input id="notice" value="30 days">
 
 <button id="saveProfile">Save Application Profile</button>
-<button id="fillApplication">Fill Current Naukri Form</button>
-</div>
+<button id="fillForm" class="secondary">Fill Current Naukri Form</button>
 
-<div class="section">
 <h3>GitHub Dashboard Sync</h3>
 
-<label>GitHub username</label>
+<label>GitHub Username</label>
 <input id="githubUser" value="abhi6904">
 
-<label>Repository name</label>
-<input id="githubRepo"
-value="job-finder-laptop-android">
+<label>GitHub Repository</label>
+<input id="githubRepo" value="job-finder-laptop-android">
 
-<label>GitHub token</label>
-<input id="githubToken"
-type="password"
-placeholder="Paste your private token">
+<label>GitHub Personal Access Token</label>
+<input id="githubToken" type="password" placeholder="Paste token here">
 
-<button id="saveGithub">Save GitHub Settings</button>
-<button id="syncGithub">Sync Naukri Jobs to Dashboard</button>
-</div>
+<button id="saveGithub" class="secondary">Save GitHub Settings</button>
+<button id="sync" class="green">Sync Naukri Jobs to Dashboard</button>
+
+<p class="note">
+The extension collects job information from Naukri pages you open.
+It does not automatically submit job applications.
+Your GitHub token is stored in Chrome extension storage on this device.
+</p>
 
 <div id="status">Ready.</div>
 
 <script src="popup.js"></script>
-
 </body>
 </html>
