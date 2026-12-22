@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Naukri Assistant</title>
+<style>
+body {
+  width: 340px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+h2 { color: #2457d6; }
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+textarea { height: 55px; }
+button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 6px;
+  background: #2457d6;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+#status {
+  margin-top: 12px;
+  color: green;
+  font-size: 12px;
+}
+.note {
+  font-size: 11px;
+  color: #666;
+}
+</style>
+</head>
+<body>
+
+<h2>My Naukri Assistant</h2>
+<p>Save your details for assisted application autofill.</p>
+
+<label>Full Name</label>
+<input id="name" placeholder="Your full name">
+
+<label>Email</label>
+<input id="email" type="email" placeholder="Your email">
+
+<label>Phone</label>
+<input id="phone" type="tel" placeholder="Your mobile number">
+
+<label>Current Location</label>
+<input id="location" placeholder="Gurugram">
+
+<label>Total Experience</label>
+<input id="experience" placeholder="5+ years">
+
+<label>Key Skills</label>
+<textarea id="skills" placeholder="Manual Testing, WMS, Postman, Linux, Jira"></textarea>
+
+<label>Notice Period</label>
+<input id="notice" placeholder="30 days">
+
+<button id="save">Save My Details</button>
+<button id="fill">Autofill Naukri Form</button>
+
+<div id="status"></div>
+
+<p class="note">
+Your details stay in your Chrome extension storage.
+Review every field and submit applications yourself.
+</p>
+
+<script src="popup.js"></script>
+</body>
+</html>
