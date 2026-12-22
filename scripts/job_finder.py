@@ -9,62 +9,113 @@ from pathlib import Path
 OUTPUT = Path("site/jobs.json")
 MAX_JOBS = 10
 
-# Roles matching your actual professional experience
+# Roles based on actual professional experience
 ROLE_KEYWORDS = [
     "manual tester",
-    "manual qa",
+    "manual qa engineer",
+    "manual qa analyst",
     "manual test engineer",
     "qa analyst",
-    "qa engineer",
+    "manual qa",
     "functional tester",
-    "functional testing",
-    "software tester",
-    "test engineer",
+    "functional test engineer",
+    "wms validation engineer",
+    "wms tester",
+    "wms test engineer",
     "validation engineer",
-    "wms",
-    "warehouse management",
-    "robotics testing",
-    "robotics validation",
-    "agv",
-    "amr",
-    "deployment engineer",
-    "application support",
-    "technical support",
-    "production support",
-    "data validation"
+    "validation tester",
+    "robotics test engineer",
+    "robotics validation engineer",
+    "agv test engineer",
+    "amr test engineer",
+    "amr deployment engineer",
+    "application support engineer",
+    "technical support engineer",
+    "production support engineer",
+    "software support engineer",
+    "data validation analyst"
 ]
 
-# Supporting skills, not professional automation experience
-SUPPORTING_KEYWORDS = [
+# Do not accept unrelated or automation-focused titles
+EXCLUDE_TITLE = [
+    "sdet",
+    "automation engineer",
+    "automation tester",
+    "automation qa",
+    "selenium engineer",
+    "python developer",
+    "software developer",
+    "full stack",
+    "bizdevops",
+    "business development",
+    "sales engineer",
+    "network engineer",
+    "embedded developer",
+    "ict engineer",
+    "devops engineer",
+    "test architect"
+]
+
+# India-based locations only
+INDIA_LOCATIONS = [
+    "india",
+    "gurugram",
+    "gurgaon",
+    "new delhi",
+    "delhi",
+    "noida",
+    "faridabad",
+    "ghaziabad",
+    "greater noida",
+    "bangalore",
+    "bengaluru",
+    "pune",
+    "hyderabad",
+    "chennai",
+    "mumbai",
+    "jaipur",
+    "chandigarh",
+    "haridwar",
+    "dehradun",
+    "ahmedabad",
+    "kolkata",
+    "lucknow",
+    "kochi"
+]
+
+REMOTE_INDIA_TERMS = [
+    "remote india",
+    "india remote",
+    "remote within india",
+    "anywhere in india",
+    "work from anywhere in india",
+    "remote - india"
+]
+
+STARTUP_TERMS = [
+    "startup",
+    "start-up",
+    "early stage",
+    "seed funded",
+    "series a",
+    "series b"
+]
+
+SUPPORTING_SKILLS = [
     "postman",
     "api testing",
     "linux",
     "jira",
     "confluence",
+    "wms",
     "inventory",
     "warehouse",
+    "agv",
+    "amr",
     "mqtt",
     "troubleshooting",
     "regression testing",
     "integration testing"
-]
-
-# Exclude automation-focused positions
-EXCLUDE_KEYWORDS = [
-    "sdet",
-    "automation test engineer",
-    "automation qa engineer",
-    "automation architect",
-    "selenium automation engineer",
-    "python automation engineer",
-    "test automation engineer",
-    "qa automation engineer"
-]
-
-INDIA_LOCATIONS = [
-    "india", "gurugram", "gurgaon", "delhi",
-    "noida", "faridabad", "bangalore", "bengaluru",
-    "pune", "hyderabad", "chennai", "mumbai"
 ]
 
 FEEDS = [
@@ -76,16 +127,35 @@ FEEDS = [
 def fetch_json(url):
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 JobFinder/3.0"}
+        headers={"User-Agent": "Mozilla/5.0 JobFinder/4.0"}
     )
     with urllib.request.urlopen(request, timeout=40) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
-def clean_text(value):
+def clean(value):
     value = html.unescape(str(value or ""))
     value = re.sub(r"<[^>]+>", " ", value)
     return re.sub(r"\s+", " ", value).strip()
+
+
+def is_india_job(location, description, remote):
+    location_text = location.lower()
+    description_text = description.lower()
+
+    # Explicit Indian city or country
+    if any(place in location_text for place in INDIA_LOCATIONS):
+        return True, "India location"
+
+    # Remote is accepted only when India eligibility is explicitly stated
+    if any(term in location_text for term in REMOTE_INDIA_TERMS):
+        return True, "Remote India"
+
+    if any(term in description_text for term in REMOTE_INDIA_TERMS):
+        return True, "Remote India - verify employer terms"
+
+    # Do not assume unspecified remote means India eligible
+    return False, "Not confirmed as India eligible"
 
 
 def search_jobs():
@@ -94,80 +164,73 @@ def search_jobs():
     for source, url in FEEDS:
         try:
             data = fetch_json(url)
+
             jobs = (
                 data.get("data", [])
                 if source == "Arbeitnow"
                 else data.get("jobs", [])
             )
 
-            print(f"{source}: {len(jobs)} listings received")
+            print(f"{source}: received {len(jobs)} jobs")
 
             for job in jobs:
-                title = clean_text(job.get("title"))
-                company = clean_text(
+                title = clean(job.get("title"))
+                company = clean(
                     job.get("company_name") or job.get("company")
                 )
-                location = clean_text(job.get("location"))
-                description = clean_text(job.get("description"))
-
-                searchable = (
-                    title + " " + description + " " + location
-                ).lower()
+                location = clean(job.get("location"))
+                description = clean(job.get("description"))
 
                 title_lower = title.lower()
+                description_lower = description.lower()
 
-                # Reject automation-focused job titles
-                if any(word in title_lower for word in EXCLUDE_KEYWORDS):
+                # Reject unrelated job titles
+                if any(word in title_lower for word in EXCLUDE_TITLE):
                     continue
 
-                # A relevant role title is mandatory
+                # Require a specific matching role in the title
                 matched_roles = [
-                    word for word in ROLE_KEYWORDS
-                    if word in title_lower
+                    role for role in ROLE_KEYWORDS
+                    if role in title_lower
                 ]
 
                 if not matched_roles:
                     continue
 
-                # Location screening
-                india_match = any(
-                    place in location.lower()
-                    for place in INDIA_LOCATIONS
-                )
-
+                # Check location eligibility
                 remote = bool(job.get("remote", False))
 
-                if not india_match and not remote:
+                eligible, location_status = is_india_job(
+                    location, description, remote
+                )
+
+                if not eligible:
                     continue
 
+                # Supporting skills improve ranking
                 matched_skills = [
-                    word for word in SUPPORTING_KEYWORDS
-                    if word in searchable
+                    skill for skill in SUPPORTING_SKILLS
+                    if skill in description_lower
                 ]
 
-                # Startup/growing-company priority:
-                # keyword-based indication only, not verified company size.
-                startup_terms = [
-                    "startup", "start-up", "early stage",
-                    "seed funded", "series a", "series b",
-                    "venture backed"
-                ]
-
-                company_text = (company + " " + description).lower()
+                company_text = (
+                    company + " " + description
+                ).lower()
 
                 startup_hint = any(
-                    term in company_text for term in startup_terms
+                    term in company_text for term in STARTUP_TERMS
                 )
 
                 score = min(
                     100,
-                    55 + len(matched_roles) * 7
-                    + len(matched_skills) * 2
-                    + (10 if india_match else 0)
+                    65
+                    + min(len(matched_roles), 2) * 8
+                    + min(len(matched_skills), 5) * 2
                     + (5 if startup_hint else 0)
                 )
 
                 job_url = job.get("url") or job.get("job_url", "")
+
                 if not job_url:
                     continue
 
@@ -175,6 +238,7 @@ def search_jobs():
                     "title": title,
                     "company": company or "Not listed",
                     "location": location or "Not specified",
+                    "location_status": location_status,
                     "url": job_url,
                     "source": source,
                     "match_score": score,
@@ -190,21 +254,25 @@ def search_jobs():
         except Exception as error:
             print(f"{source} error: {error}")
 
-    unique = {}
-    for job in results:
-        unique[job["url"]] = job
+    # Remove duplicates
+    unique = {
+        job["url"]: job for job in results
+    }
 
-    # Startup keyword indications receive a ranking boost.
-    sorted_jobs = sorted(
+    # Rank startup keyword indications first, then role match
+    shortlisted = sorted(
         unique.values(),
-        key=lambda item: (
-            item["startup_priority_hint"],
-            item["match_score"]
+        key=lambda job: (
+            job["startup_priority_hint"],
+            job["match_score"]
         ),
         reverse=True
-    )
+    )[:MAX_JOBS]
 
-    return sorted_jobs[:MAX_JOBS]
+    print(f"India-eligible matching jobs: {len(unique)}")
+    print(f"Final shortlist: {len(shortlisted)}")
+
+    return shortlisted
 
 
 def main():
@@ -223,7 +291,7 @@ def main():
         encoding="utf-8"
     )
 
-    print(f"Final shortlist: {len(jobs)} jobs")
+    print(f"Saved {len(jobs)} jobs")
 
 
 if __name__ == "__main__":
