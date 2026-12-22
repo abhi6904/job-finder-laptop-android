@@ -1,28 +1,29 @@
 
 {
   "manifest_version": 3,
-  "name": "My Naukri Assistant",
-  "version": "1.0.0",
-  "description": "Helps autofill supported Naukri application forms.",
+  "name": "Naukri Login Assistant",
+  "version": "2.1.0",
+  "description": "Search Naukri jobs and sync job records to GitHub.",
   "permissions": [
     "storage",
-    "activeTab"
+    "tabs"
   ],
   "host_permissions": [
     "https://www.naukri.com/*",
-    "https://*.naukri.com/*"
+    "https://api.github.com/*"
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "My Naukri Assistant"
+    "default_title": "Naukri Login Assistant"
   },
   "content_scripts": [
     {
       "matches": [
-        "https://www.naukri.com/*",
-        "https://*.naukri.com/*"
+        "https://www.naukri.com/*"
       ],
-      "js": ["content.js"],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_idle"
     }
   ]
