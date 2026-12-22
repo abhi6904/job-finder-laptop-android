@@ -5,69 +5,196 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Job Finder</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f6fa;color:#202938}
-header{background:#172554;color:white;padding:22px 16px}
-header h1{margin:0 0 8px;font-size:24px}
-header p{margin:0;color:#dbeafe}
-main{max-width:1000px;margin:auto;padding:18px}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
-.stat{background:white;border-radius:10px;padding:14px;flex:1;min-width:125px}
-.stat strong{display:block;font-size:22px;margin-top:5px}
-input,select{padding:12px;border:1px solid #cbd5e1;border-radius:8px;font-size:15px}
-input{width:100%;margin-bottom:12px}
-select{width:100%;margin-bottom:14px;background:white}
-.job{background:white;border-radius:12px;padding:18px;margin-bottom:14px;border:1px solid #e2e8f0}
-.job h2{font-size:19px;margin:0 0 8px}
-.meta{color:#475569;font-size:14px;line-height:1.7}
-.score{display:inline-block;background:#dcfce7;color:#166534;padding:5px 9px;border-radius:6px;font-size:13px;margin:10px 0}
-.description{font-size:14px;line-height:1.5}
-button{padding:10px 14px;border:0;border-radius:7px;cursor:pointer;font-size:14px;margin:5px 5px 0 0}
-.apply{background:#2563eb;color:white}
-.approve{background:#dcfce7;color:#166534}
-.reject{background:#fee2e2;color:#991b1b}
-.manual{background:#fef3c7;color:#92400e}
-.done{background:#dcfce7;color:#166534}
-.pending{background:#dbeafe;color:#1e40af}
-.failed{background:#fee2e2;color:#991b1b}
-.status{font-size:13px;color:#475569;margin:10px 0}
-footer{text-align:center;color:#64748b;padding:25px}
-.notice{background:#fff7ed;padding:12px;border-radius:8px;margin-bottom:15px;font-size:13px;color:#9a3412}
-.empty{padding:20px;background:white;border-radius:10px}
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #202938;
+}
+
+header {
+  background: #172554;
+  color: white;
+  padding: 22px 16px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+header p {
+  margin: 0;
+  color: #dbeafe;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 18px;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.stat {
+  background: white;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 125px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+select {
+  width: 100%;
+  margin-bottom: 14px;
+  background: white;
+}
+
+.job {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+.job h2 {
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.meta {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.score {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px 5px 0 0;
+}
+
+.apply { background: #2563eb; color: white; }
+.approve { background: #dcfce7; color: #166534; }
+.reject { background: #fee2e2; color: #991b1b; }
+.manual { background: #fef3c7; color: #92400e; }
+.done { background: #dcfce7; color: #166534; }
+.pending { background: #dbeafe; color: #1e40af; }
+.failed { background: #fee2e2; color: #991b1b; }
+
+.status {
+  font-size: 13px;
+  color: #475569;
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  padding: 25px;
+}
+
+.notice {
+  background: #fff7ed;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: #9a3412;
+}
+
+.empty {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>My Job Finder</h1>
-<p>Daily job matches · QA · WMS Validation · Robotics · Support</p>
+  <h1>My Job Finder</h1>
+  <p>Daily job matches · QA · WMS Validation · Robotics · Support</p>
 </header>
 
 <main>
+
 <div class="stats">
-<div class="stat">Total jobs<strong id="total">0</strong></div>
-<div class="stat">Approved<strong id="approved">0</strong></div>
-<div class="stat">Rejected<strong id="rejected">0</strong></div>
-<div class="stat">Applied<strong id="applied">0</strong></div>
-<div class="stat">Manual<strong id="manualCount">0</strong></div>
+  <div class="stat">Total jobs<strong id="total">0</strong></div>
+  <div class="stat">Approved<strong id="approved">0</strong></div>
+  <div class="stat">Rejected<strong id="rejected">0</strong></div>
+  <div class="stat">Applied<strong id="applied">0</strong></div>
+  <div class="stat">Manual<strong id="manualCount">0</strong></div>
 </div>
 
 <div class="notice">
-Approval records your permission to apply. This website does not submit applications automatically yet. Only mark a job as applied after the platform confirms submission.
+  Approval records your permission to apply. This website does not submit
+  applications automatically. Only mark a job as applied after the platform
+  confirms submission.
 </div>
 
-<input id="search" type="search" placeholder="Search title, company or location...">
+<input id="search" type="search"
+       placeholder="Search title, company or location...">
 
 <select id="filter">
-<option value="all">All jobs</option>
-<option value="approved">Approved</option>
-<option value="manual">Manual apply needed</option>
-<option value="applied">Applied</option>
-<option value="rejected">Rejected</option>
+  <option value="all">All jobs</option>
+  <option value="approved">Approved</option>
+  <option value="manual">Manual apply needed</option>
+  <option value="applied">Applied</option>
+  <option value="rejected">Rejected</option>
 </select>
 
 <p id="updated" class="meta">Loading latest jobs...</p>
 <section id="jobs"></section>
+
 </main>
 
 <footer>My Job Finder · Application tracking</footer>
@@ -89,45 +216,79 @@ function save() {
 }
 
 function getRecord(url) {
-  return records[url] || {decision:"", status:"not_reviewed"};
+  return records[url] || {
+    decision: "",
+    status: "not_reviewed"
+  };
 }
 
 function update(url, changes) {
   const current = getRecord(url);
-  records[url] = {...current, ...changes, updatedAt:new Date().toISOString()};
+
+  records[url] = {
+    ...current,
+    ...changes,
+    updatedAt: new Date().toISOString()
+  };
+
   save();
   render();
 }
 
 function approveJob(url) {
   update(url, {
-    decision:"approved",
-    status:"manual",
-    message:"Approved. Manual application required until an authorised integration is available."
+    decision: "approved",
+    status: "manual",
+    message: "Approved. Manual application required."
   });
 }
 
 function rejectJob(url) {
-  update(url, {decision:"rejected",status:"rejected"});
+  update(url, {
+    decision: "rejected",
+    status: "rejected"
+  });
 }
 
 function markApplied(url) {
-  const ok = confirm("Have you successfully submitted this application on the job platform?");
+  const ok = confirm(
+    "Have you successfully submitted this application on the job platform?"
+  );
+
   if (!ok) return;
-  update(url, {status:"applied",message:"Marked as submitted by you."});
+
+  update(url, {
+    status: "applied",
+    message: "Marked as submitted by you."
+  });
 }
 
 function markFailed(url) {
-  update(url, {status:"failed",message:"Application attempt was unsuccessful."});
+  update(url, {
+    status: "failed",
+    message: "Application attempt was unsuccessful."
+  });
 }
 
 function statusLabel(record) {
-  if (record.status === "applied") return "✓ Applied – submission confirmed by you";
-  if (record.status === "manual") return "Manual apply needed";
-  if (record.status === "pending") return "Approved – pending";
-  if (record.status === "failed") return "Application failed";
-  if (record.decision === "approved") return "Approved";
-  if (record.decision === "rejected") return "Rejected";
+  if (record.status === "applied")
+    return "✓ Applied – submission confirmed by you";
+
+  if (record.status === "manual")
+    return "Manual apply needed";
+
+  if (record.status === "pending")
+    return "Approved – pending";
+
+  if (record.status === "failed")
+    return "Application failed";
+
+  if (record.decision === "approved")
+    return "Approved";
+
+  if (record.decision === "rejected")
+    return "Rejected";
+
   return "Not reviewed";
 }
 
@@ -140,13 +301,22 @@ function makeButton(label, className, callback) {
 }
 
 function render() {
-  const query = document.getElementById("search").value.toLowerCase();
+  const query = document.getElementById("search")
+    .value.toLowerCase();
+
   const filter = document.getElementById("filter").value;
 
-  const approved = Object.values(records).filter(x => x.decision === "approved").length;
-  const rejected = Object.values(records).filter(x => x.decision === "rejected").length;
-  const applied = Object.values(records).filter(x => x.status === "applied").length;
-  const manual = Object.values(records).filter(x => x.status === "manual").length;
+  const approved = Object.values(records)
+    .filter(x => x.decision === "approved").length;
+
+  const rejected = Object.values(records)
+    .filter(x => x.decision === "rejected").length;
+
+  const applied = Object.values(records)
+    .filter(x => x.status === "applied").length;
+
+  const manual = Object.values(records)
+    .filter(x => x.status === "manual").length;
 
   document.getElementById("total").textContent = allJobs.length;
   document.getElementById("approved").textContent = approved;
@@ -156,13 +326,28 @@ function render() {
 
   const filtered = allJobs.filter(job => {
     const record = getRecord(job.url);
-    const text = [job.title,job.company,job.location,job.description].join(" ").toLowerCase();
+
+    const text = [
+      job.title,
+      job.company,
+      job.location,
+      job.description
+    ].join(" ").toLowerCase();
 
     if (!text.includes(query)) return false;
-    if (filter === "approved") return record.decision === "approved";
-    if (filter === "manual") return record.status === "manual";
-    if (filter === "applied") return record.status === "applied";
-    if (filter === "rejected") return record.decision === "rejected";
+
+    if (filter === "approved")
+      return record.decision === "approved";
+
+    if (filter === "manual")
+      return record.status === "manual";
+
+    if (filter === "applied")
+      return record.status === "applied";
+
+    if (filter === "rejected")
+      return record.decision === "rejected";
+
     return record.decision !== "rejected";
   });
 
@@ -193,27 +378,40 @@ function render() {
 
     const score = document.createElement("span");
     score.className = "score";
-    score.textContent = (job.match_score ?? 0) + "% keyword match";
+    score.textContent =
+      (job.match_score ?? 0) + "% keyword match";
 
     const description = document.createElement("p");
     description.className = "description";
-    description.textContent = (job.description || "").slice(0,450);
+    description.textContent =
+      (job.description || "").slice(0, 450);
 
     const record = getRecord(job.url);
+
     const status = document.createElement("p");
     status.className = "status";
-    status.textContent = "Application status: " + statusLabel(record);
+    status.textContent =
+      "Application status: " + statusLabel(record);
 
     const applicationType = document.createElement("p");
     applicationType.className = "meta";
     applicationType.textContent =
-      "Application method: " + (job.application_type || "Not verified");
+      "Application method: " +
+      (job.application_type || "Not verified");
 
-    card.append(title,meta,score,applicationType,description,status);
+    card.append(
+      title,
+      meta,
+      score,
+      applicationType,
+      description,
+      status
+    );
 
     if (job.url) {
       try {
         const parsed = new URL(job.url);
+
         const validHost =
           parsed.hostname === "naukri.com" ||
           parsed.hostname.endsWith(".naukri.com") ||
@@ -221,38 +419,68 @@ function render() {
           parsed.hostname.endsWith(".indeed.com");
 
         if (validHost && parsed.protocol === "https:") {
-          const apply = makeButton("Open job on platform","apply",() => {
-            window.open(parsed.href,"_blank","noopener,noreferrer");
-          });
-          card.appendChild(apply);
+          card.appendChild(
+            makeButton("Open job on platform", "apply", () => {
+              window.open(
+                parsed.href,
+                "_blank",
+                "noopener,noreferrer"
+              );
+            })
+          );
         } else {
           const warning = document.createElement("p");
           warning.className = "status";
-          warning.textContent = "External or unverified job link – excluded from direct platform apply.";
+          warning.textContent =
+            "External or unverified job link.";
           card.appendChild(warning);
         }
       } catch {
-        // Do not render unsafe or invalid links.
+        // Ignore invalid links.
       }
     }
 
-    if (record.decision !== "approved" && record.status !== "applied") {
-      card.appendChild(makeButton("Approve for application","approve",() => approveJob(job.url)));
+    if (
+      record.decision !== "approved" &&
+      record.status !== "applied"
+    ) {
+      card.appendChild(
+        makeButton("Approve for application", "approve",
+          () => approveJob(job.url))
+      );
     }
 
-    if (record.decision !== "rejected" && record.status !== "applied") {
-      card.appendChild(makeButton("Reject","reject",() => rejectJob(job.url)));
+    if (
+      record.decision !== "rejected" &&
+      record.status !== "applied"
+    ) {
+      card.appendChild(
+        makeButton("Reject", "reject",
+          () => rejectJob(job.url))
+      );
     }
 
-    if (record.decision === "approved" && record.status !== "applied") {
-      card.appendChild(makeButton("Mark as applied","done",() => markApplied(job.url)));
-      card.appendChild(makeButton("Mark attempt failed","failed",() => markFailed(job.url)));
+    if (
+      record.decision === "approved" &&
+      record.status !== "applied"
+    ) {
+      card.appendChild(
+        makeButton("Mark as applied", "done",
+          () => markApplied(job.url))
+      );
+
+      card.appendChild(
+        makeButton("Mark attempt failed", "failed",
+          () => markFailed(job.url))
+      );
     }
 
     if (record.status === "failed") {
-      card.appendChild(makeButton("Retry manually","manual",() => {
-        update(job.url,{status:"manual"});
-      }));
+      card.appendChild(
+        makeButton("Retry manually", "manual", () => {
+          update(job.url, { status: "manual" });
+        })
+      );
     }
 
     container.appendChild(card);
@@ -261,27 +489,70 @@ function render() {
 
 async function loadJobs() {
   try {
-    const response = await fetch("jobs.json?time=" + Date.now());
-    if (!response.ok) throw new Error("Could not load jobs.json");
+    const [publicResponse, naukriResponse] =
+      await Promise.all([
+        fetch("jobs.json?time=" + Date.now()),
+        fetch("naukri-jobs.json?time=" + Date.now())
+      ]);
 
-    const data = await response.json();
-    allJobs = data.jobs || [];
+    if (!publicResponse.ok) {
+      throw new Error("Could not load jobs.json");
+    }
+
+    const publicData = await publicResponse.json();
+
+    let naukriData = { jobs: [], updated_at: null };
+
+    if (naukriResponse.ok) {
+      naukriData = await naukriResponse.json();
+    }
+
+    const publicJobs = (publicData.jobs || []).map(job => ({
+      ...job,
+      source: job.source || "Public job search"
+    }));
+
+    const naukriJobs = (naukriData.jobs || []).map(job => ({
+      ...job,
+      description: job.description || job.details || "",
+      source: "Naukri",
+      application_type: "Open Naukri and apply manually"
+    }));
+
+    const uniqueJobs = new Map();
+
+    [...publicJobs, ...naukriJobs].forEach(job => {
+      if (job.url && !uniqueJobs.has(job.url)) {
+        uniqueJobs.set(job.url, job);
+      }
+    });
+
+    allJobs = Array.from(uniqueJobs.values());
 
     document.getElementById("updated").textContent =
-      "Last updated: " + (data.updated_at || "Not available") +
-      " · " + allJobs.length + " jobs found";
+      "Public jobs updated: " +
+      (publicData.updated_at || "N/A") +
+      " · Naukri jobs: " +
+      naukriJobs.length +
+      " · Total unique jobs: " +
+      allJobs.length;
 
     render();
+
   } catch (error) {
     document.getElementById("updated").textContent =
-      "Unable to load jobs. Check that jobs.json exists.";
+      "Unable to load jobs: " + error.message;
   }
 }
 
-document.getElementById("search").addEventListener("input",render);
-document.getElementById("filter").addEventListener("change",render);
+document.getElementById("search")
+  .addEventListener("input", render);
+
+document.getElementById("filter")
+  .addEventListener("change", render);
 
 loadJobs();
 </script>
+
 </body>
 </html>
