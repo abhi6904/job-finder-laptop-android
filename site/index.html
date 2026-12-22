@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Job Finder</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #202938;
+}
+header {
+  background: #172554;
+  color: white;
+  padding: 22px 16px;
+}
+header h1 { margin: 0 0 8px; font-size: 24px; }
+header p { margin: 0; color: #dbeafe; }
+main { max-width: 950px; margin: auto; padding: 18px; }
+.stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.stat {
+  background: white;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 120px;
+}
+.stat strong { display: block; font-size: 22px; margin-top: 5px; }
+input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+.job {
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 14px;
+  border: 1px solid #e2e8f0;
+}
+.job h2 { font-size: 19px; margin: 0 0 8px; }
+.meta { color: #475569; font-size: 14px; line-height: 1.7; }
+.score {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin: 10px 0;
+}
+.description { font-size: 14px; line-height: 1.5; }
+button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px 5px 0 0;
+}
+.apply { background: #2563eb; color: white; }
+.approve { background: #dcfce7; color: #166534; }
+.reject { background: #fee2e2; color: #991b1b; }
+.status { font-size: 13px; color: #475569; }
+footer { text-align: center; color: #64748b; padding: 25px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>My Job Finder</h1>
+  <p>Daily job matches for QA, WMS Validation, Robotics and Support</p>
+</header>
+
+<main>
+  <div class="stats">
+    <div class="stat">Total jobs<strong id="total">0</strong></div>
+    <div class="stat">Approved<strong id="approved">0</strong></div>
+    <div class="stat">Rejected<strong id="rejected">0</strong></div>
+  </div>
+
+  <input id="search" type="search"
+    placeholder="Search job title, company or location...">
+
+  <p id="updated" class="meta">Loading latest jobs...</p>
+  <section id="jobs"></section>
+</main>
+
+<footer>My Job Finder · Your application, your final approval.</footer>
+
+<script>
+const decisions = JSON.parse(
+  localStorage.getItem("jobDecisions") || "{}"
+);
+
+let allJobs = [];
+
+function saveDecisions() {
+  localStorage.setItem("jobDecisions", JSON.stringify(decisions));
+}
+
+function decide(url, value) {
+  decisions[url] = value;
+  saveDecisions();
+  render();
+}
+
+function render() {
+  const query = document.getElementById("search").value.toLowerCase();
+
+  const approved = Object.values(decisions).filter(x => x === "approved").length;
+  const rejected = Object.values(decisions).filter(x => x === "rejected").length;
+
+  document.getElementById("total").textContent = allJobs.length;
+  document.getElementById("approved").textContent = approved;
+  document.getElementById("rejected").textContent = rejected;
+
+  const filtered = allJobs.filter(job => {
+    const text = [
+      job.title, job.company, job.location, job.description
+    ].join(" ").toLowerCase();
+
+    return text.includes(query) && decisions[job.url] !== "rejected";
+  });
+
+  const container = document.getElementById("jobs");
+  container.innerHTML = "";
+
+  if (!filtered.length) {
+    container.textContent = "No matching jobs found.";
+    return;
+  }
+
+  filtered.forEach(job => {
+    const card = document.createElement("article");
+    card.className = "job";
+
+    const title = document.createElement("h2");
+    title.textContent = job.title || "Job title not available";
+
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent =
+      (job.company || "Company not listed") + " · " +
+      (job.location || "Location not specified") + " · " +
+      (job.source || "Job source");
+
+    const score = document.createElement("span");
+    score.className = "score";
+    score.textContent = (job.match_score ?? 0) + "% match";
+
+    const description = document.createElement("p");
+    description.className = "description";
+    description.textContent = (job.description || "").slice(0, 450);
+
+    const status = document.createElement("p");
+    status.className = "status";
+    status.textContent = decisions[job.url] === "approved"
+      ? "✓ Approved"
+      : "Not reviewed";
+
+    const approve = document.createElement("button");
+    approve.className = "approve";
+    approve.textContent = "Approve";
+    approve.onclick = () => decide(job.url, "approved");
+
+    const reject = document.createElement("button");
+    reject.className = "reject";
+    reject.textContent = "Reject";
+    reject.onclick = () => decide(job.url, "rejected");
+
+    card.append(title, meta, score, description, status);
+
+    if (job.url) {
+      const apply = document.createElement("button");
+      apply.className = "apply";
+      apply.textContent = "Apply Now";
+      apply.onclick = () => window.open(job.url, "_blank", "noopener");
+      card.appendChild(apply);
+    }
+
+    card.append(approve, reject);
+    container.appendChild(card);
+  });
+}
+
+async function loadJobs() {
+  try {
+    const response = await fetch("jobs.json?time=" + Date.now());
+    if (!response.ok) throw new Error("Could not load jobs.json");
+
+    const data = await response.json();
+    allJobs = data.jobs || [];
+
+    document.getElementById("updated").textContent =
+      "Last updated: " + (data.updated_at || "Not available") +
+      " · " + allJobs.length + " jobs found";
+
+    render();
+  } catch (error) {
+    document.getElementById("updated").textContent =
+      "Unable to load jobs. Please check that jobs.json exists.";
+  }
+}
+
+document.getElementById("search").addEventListener("input", render);
+loadJobs();
+</script>
+</body>
+</html>
