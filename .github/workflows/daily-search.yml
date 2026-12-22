@@ -25,6 +25,9 @@ jobs:
           python-version: "3.11"
 
       - name: Run job search
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python scripts/job_finder.py
 
       - name: Save job results
