@@ -3,89 +3,178 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Naukri Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naukri Login Assistant</title>
+
 <style>
-body {
-  width: 340px;
-  padding: 16px;
-  font-family: Arial, sans-serif;
-  background: #f5f7fb;
-  color: #222;
+* {
+  box-sizing: border-box;
 }
-h2 { color: #2457d6; }
+
+body {
+  width: 360px;
+  padding: 15px;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f7f8fa;
+}
+
+h2 {
+  margin-top: 0;
+  color: #1769aa;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.section {
+  background: white;
+  padding: 12px;
+  margin-top: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
 label {
   display: block;
-  margin-top: 12px;
+  margin-top: 10px;
+  font-size: 13px;
   font-weight: bold;
 }
-input, textarea {
+
+input, select, button {
   width: 100%;
-  box-sizing: border-box;
   padding: 9px;
   margin-top: 5px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+input, select {
   border: 1px solid #ccc;
-  border-radius: 6px;
+  background: white;
 }
-textarea { height: 55px; }
+
 button {
-  width: 100%;
-  padding: 11px;
-  margin-top: 14px;
-  border: none;
-  border-radius: 6px;
-  background: #2457d6;
+  border: 0;
+  background: #1769aa;
   color: white;
-  font-weight: bold;
   cursor: pointer;
+  font-weight: bold;
 }
+
+button:hover {
+  background: #0e5088;
+}
+
+.secondary {
+  background: #555;
+}
+
 #status {
+  padding: 10px;
   margin-top: 12px;
-  color: green;
+  background: #eaf2fb;
+  border-radius: 5px;
   font-size: 12px;
-}
-.note {
-  font-size: 11px;
-  color: #666;
+  overflow-wrap: anywhere;
 }
 </style>
 </head>
+
 <body>
 
-<h2>My Naukri Assistant</h2>
-<p>Save your details for assisted application autofill.</p>
+<h2>Naukri Job Assistant</h2>
 
-<label>Full Name</label>
-<input id="name" placeholder="Your full name">
+<div class="section">
+<h3>Job Search Preferences</h3>
+
+<label>Job keywords</label>
+<input id="keywords"
+value="Manual Tester, Manual QA, WMS Validation">
+
+<label>Preferred location</label>
+<input id="location"
+value="Gurugram, Delhi NCR, Noida">
+
+<label>Experience (years)</label>
+<input id="experience" type="number" value="5">
+
+<label>Minimum salary (LPA)</label>
+<input id="salary" type="number" value="4">
+
+<label>Job preference</label>
+<select id="jobType">
+  <option value="all">All suitable jobs</option>
+  <option value="manual">Manual Testing / QA</option>
+  <option value="validation">WMS / Robotics Validation</option>
+  <option value="support">Application / Technical Support</option>
+</select>
+
+<button id="save">Save Search Preferences</button>
+<button id="search">Search Jobs on Naukri</button>
+</div>
+
+<div class="section">
+<h3>My Application Profile</h3>
+
+<label>Full name</label>
+<input id="fullName" placeholder="Your full name">
 
 <label>Email</label>
 <input id="email" type="email" placeholder="Your email">
 
 <label>Phone</label>
-<input id="phone" type="tel" placeholder="Your mobile number">
+<input id="phone" type="tel" placeholder="Your phone number">
 
-<label>Current Location</label>
-<input id="location" placeholder="Gurugram">
+<label>Current location</label>
+<input id="profileLocation" value="Gurugram">
 
-<label>Total Experience</label>
-<input id="experience" placeholder="5+ years">
+<label>Total experience</label>
+<input id="profileExperience" value="5 years">
 
-<label>Key Skills</label>
-<textarea id="skills" placeholder="Manual Testing, WMS, Postman, Linux, Jira"></textarea>
+<label>Current company</label>
+<input id="company" value="Grey Orange India Pvt. Ltd.">
 
-<label>Notice Period</label>
-<input id="notice" placeholder="30 days">
+<label>Current designation</label>
+<input id="designation" value="WMS Validation Engineer">
 
-<button id="save">Save My Details</button>
-<button id="fill">Autofill Naukri Form</button>
+<label>Skills</label>
+<input id="skills"
+value="Manual Testing, WMS Validation, Postman, Linux, Jira">
 
-<div id="status"></div>
+<label>Notice period</label>
+<input id="notice" value="30 days">
 
-<p class="note">
-Your details stay in your Chrome extension storage.
-Review every field and submit applications yourself.
-</p>
+<button id="saveProfile">Save Application Profile</button>
+<button id="fillApplication">Fill Current Naukri Form</button>
+</div>
+
+<div class="section">
+<h3>GitHub Dashboard Sync</h3>
+
+<label>GitHub username</label>
+<input id="githubUser" value="abhi6904">
+
+<label>Repository name</label>
+<input id="githubRepo"
+value="job-finder-laptop-android">
+
+<label>GitHub token</label>
+<input id="githubToken"
+type="password"
+placeholder="Paste your private token">
+
+<button id="saveGithub">Save GitHub Settings</button>
+<button id="syncGithub">Sync Naukri Jobs to Dashboard</button>
+</div>
+
+<div id="status">Ready.</div>
 
 <script src="popup.js"></script>
+
 </body>
 </html>
