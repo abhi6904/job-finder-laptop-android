@@ -1,6 +1,7 @@
 
 import json
 import re
+import html
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -8,21 +9,62 @@ from pathlib import Path
 OUTPUT = Path("site/jobs.json")
 MAX_JOBS = 10
 
-INCLUDE = [
-    "manual tester", "manual qa", "qa analyst", "functional tester",
-    "validation engineer", "wms", "warehouse management",
-    "robotics", "agv", "amr", "application support",
-    "technical support", "data validation"
+# Roles matching your actual professional experience
+ROLE_KEYWORDS = [
+    "manual tester",
+    "manual qa",
+    "manual test engineer",
+    "qa analyst",
+    "qa engineer",
+    "functional tester",
+    "functional testing",
+    "software tester",
+    "test engineer",
+    "validation engineer",
+    "wms",
+    "warehouse management",
+    "robotics testing",
+    "robotics validation",
+    "agv",
+    "amr",
+    "deployment engineer",
+    "application support",
+    "technical support",
+    "production support",
+    "data validation"
 ]
 
-EXCLUDE = [
-    "senior sdet", "lead sdet", "automation architect",
-    "automation only", "5+ years selenium", "expert selenium"
+# Supporting skills, not professional automation experience
+SUPPORTING_KEYWORDS = [
+    "postman",
+    "api testing",
+    "linux",
+    "jira",
+    "confluence",
+    "inventory",
+    "warehouse",
+    "mqtt",
+    "troubleshooting",
+    "regression testing",
+    "integration testing"
 ]
 
-LOCATION_TERMS = [
-    "india", "gurugram", "gurgaon", "delhi", "noida",
-    "remote", "work from home", "india remote"
+# Exclude automation-focused positions
+EXCLUDE_KEYWORDS = [
+    "sdet",
+    "automation test engineer",
+    "automation qa engineer",
+    "automation architect",
+    "selenium automation engineer",
+    "python automation engineer",
+    "test automation engineer",
+    "qa automation engineer"
+]
+
+INDIA_LOCATIONS = [
+    "india", "gurugram", "gurgaon", "delhi",
+    "noida", "faridabad", "bangalore", "bengaluru",
+    "pune", "hyderabad", "chennai", "mumbai"
 ]
 
 FEEDS = [
@@ -34,85 +76,142 @@ FEEDS = [
 def fetch_json(url):
     request = urllib.request.Request(
         url,
-        headers={"User-Agent": "JobFinder/1.0"}
+        headers={"User-Agent": "Mozilla/5.0 JobFinder/3.0"}
     )
-    with urllib.request.urlopen(request, timeout=25) as response:
+    with urllib.request.urlopen(request, timeout=40) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
-def get_jobs():
+def clean_text(value):
+    value = html.unescape(str(value or ""))
+    value = re.sub(r"<[^>]+>", " ", value)
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def search_jobs():
     results = []
 
     for source, url in FEEDS:
         try:
             data = fetch_json(url)
-            jobs = data.get("data", []) if source == "Arbeitnow" else data.get("jobs", [])
+            jobs = (
+                data.get("data", [])
+                if source == "Arbeitnow"
+                else data.get("jobs", [])
+            )
+
+            print(f"{source}: {len(jobs)} listings received")
 
             for job in jobs:
-                title = job.get("title", "")
-                description = re.sub(
-                    r"<[^>]+>", " ",
-                    job.get("description", "") or ""
+                title = clean_text(job.get("title"))
+                company = clean_text(
+                    job.get("company_name") or job.get("company")
                 )
-                location = job.get("location", "") or ""
-                tags = job.get("tags", [])
-                text = " ".join([
-                    title, description, location,
-                    " ".join(tags) if isinstance(tags, list) else str(tags)
-                ]).lower()
+                location = clean_text(job.get("location"))
+                description = clean_text(job.get("description"))
 
-                if any(word in text for word in EXCLUDE):
+                searchable = (
+                    title + " " + description + " " + location
+                ).lower()
+
+                title_lower = title.lower()
+
+                # Reject automation-focused job titles
+                if any(word in title_lower for word in EXCLUDE_KEYWORDS):
                     continue
 
-                matches = [
-                    word for word in INCLUDE if word in text
+                # A relevant role title is mandatory
+                matched_roles = [
+                    word for word in ROLE_KEYWORDS
+                    if word in title_lower
                 ]
-                if not matches:
+
+                if not matched_roles:
                     continue
 
-                location_text = location.lower()
+                # Location screening
+                india_match = any(
+                    place in location.lower()
+                    for place in INDIA_LOCATIONS
+                )
+
                 remote = bool(job.get("remote", False))
-                if not remote and not any(
-                    word in location_text for word in LOCATION_TERMS
-                ):
+
+                if not india_match and not remote:
                     continue
 
-                score = min(100, 45 + len(matches) * 10)
+                matched_skills = [
+                    word for word in SUPPORTING_KEYWORDS
+                    if word in searchable
+                ]
+
+                # Startup/growing-company priority:
+                # keyword-based indication only, not verified company size.
+                startup_terms = [
+                    "startup", "start-up", "early stage",
+                    "seed funded", "series a", "series b",
+                    "venture backed"
+                ]
+
+                company_text = (company + " " + description).lower()
+
+                startup_hint = any(
+                    term in company_text for term in startup_terms
+                )
+
+                score = min(
+                    100,
+                    55 + len(matched_roles) * 7
+                    + len(matched_skills) * 2
+                    + (10 if india_match else 0)
+                    + (5 if startup_hint else 0)
+                )
+
+                job_url = job.get("url") or job.get("job_url", "")
+                if not job_url:
+                    continue
+
                 results.append({
                     "title": title,
-                    "company": job.get("company_name")
-                                or job.get("company", "Not listed"),
+                    "company": company or "Not listed",
                     "location": location or "Not specified",
-                    "url": job.get("url") or job.get("job_url", ""),
+                    "url": job_url,
                     "source": source,
                     "match_score": score,
-                    "matched_skills": matches,
-                    "description": description[:1200],
+                    "startup_priority_hint": startup_hint,
+                    "matched_roles": matched_roles,
+                    "matched_skills": matched_skills,
+                    "description": description[:1500],
                     "salary": job.get("salary", "Not listed"),
                     "posted_at": job.get("created_at")
                                  or job.get("publication_date", "")
                 })
 
         except Exception as error:
-            print(f"Could not fetch {source}: {error}")
+            print(f"{source} error: {error}")
 
-    # Remove duplicate listings by URL
     unique = {}
     for job in results:
-        if job["url"]:
-            unique[job["url"]] = job
+        unique[job["url"]] = job
 
-    return sorted(
+    # Startup keyword indications receive a ranking boost.
+    sorted_jobs = sorted(
         unique.values(),
-        key=lambda item: item["match_score"],
+        key=lambda item: (
+            item["startup_priority_hint"],
+            item["match_score"]
+        ),
         reverse=True
-    )[:MAX_JOBS]
+    )
+
+    return sorted_jobs[:MAX_JOBS]
 
 
 def main():
-    jobs = get_jobs()
+    jobs = search_jobs()
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+
     result = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "total_jobs": len(jobs),
@@ -124,7 +223,7 @@ def main():
         encoding="utf-8"
     )
 
-    print(f"Saved {len(jobs)} matching jobs to {OUTPUT}")
+    print(f"Final shortlist: {len(jobs)} jobs")
 
 
 if __name__ == "__main__":
