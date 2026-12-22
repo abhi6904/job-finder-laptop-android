@@ -1,9 +1,8 @@
-
 {
   "manifest_version": 3,
-  "name": "Naukri Login Assistant",
-  "version": "2.1.0",
-  "description": "Search Naukri jobs and sync job records to GitHub.",
+  "name": "Naukri Job Assistant",
+  "version": "3.0.0",
+  "description": "Search Naukri jobs, assist with application forms and sync jobs to GitHub.",
   "permissions": [
     "storage",
     "tabs"
@@ -14,16 +13,12 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Naukri Login Assistant"
+    "default_title": "Naukri Job Assistant"
   },
   "content_scripts": [
     {
-      "matches": [
-        "https://www.naukri.com/*"
-      ],
-      "js": [
-        "content.js"
-      ],
+      "matches": ["https://www.naukri.com/*"],
+      "js": ["content.js"],
       "run_at": "document_idle"
     }
   ]
