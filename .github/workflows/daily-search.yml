@@ -3,15 +3,16 @@ name: Daily Job Search
 
 on:
   schedule:
-    # 8:00 AM India time (UTC +5:30)
     - cron: "30 2 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
-  search-jobs:
+  search-and-deploy:
     runs-on: ubuntu-latest
 
     steps:
@@ -33,3 +34,14 @@ jobs:
           git add site/jobs.json
           git diff --cached --quiet || git commit -m "Update daily job results"
           git push
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy website
+        uses: actions/deploy-pages@v4
