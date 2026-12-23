@@ -4,7 +4,14 @@ name: Daily Job Search
 on:
   schedule:
     - cron: "30 2 * * *"
+
   workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - "site/naukri-jobs.json"
 
 permissions:
   contents: write
@@ -24,7 +31,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run job search and read Gmail alerts
+      - name: Run job search
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
