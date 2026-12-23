@@ -1,747 +1,7 @@
 {
-  "updated_at": "2026-12-22T11:38:44.507750+00:00",
-  "total_jobs": 89,
+  "updated_at": "2026-12-23T03:48:11.495Z",
+  "total_jobs": 174,
   "jobs": [
-    {
-      "details": "Manual Test Engineer\nSyansoft\n3.7\n83 Reviews\n1-4 Yrs\nGurugram\nLooking for a proficient Manual Test Engineer, who can meticulously evaluate software f...\nProduct qualityTest case executionManual testingApplication softwareSoftware solutionsTestingQualityTest engineering\n3+ weeks ago\nSave",
-      "source": "Naukri",
-      "title": "Manual Test Engineer",
-      "url": "https://www.naukri.com/job-listings-manual-test-engineer-syansoft-gurugram-1-to-4-years-041125500771",
-      "status": "Found"
-    },
-    {
-      "details": "Manual Tester\nQapitol Qa\n3.6\n178 Reviews\n2-4 Yrs\nGurugram\nRequired Skills & Experience: . Strong experience in Manual Testing of Web and Mobile a...\nIOSSoftware testingAndroid TestingMobile Automation TestingAPI TestingIoIOS TestingManual testing\n3 weeks ago\nSave",
-      "source": "Naukri",
-      "title": "Manual Tester",
-      "url": "https://www.naukri.com/job-listings-manual-tester-qapitol-qa-gurugram-2-to-4-years-301126020379?src=directSearch&sid=17979321356199174&xp=2&px=1",
-      "status": "Found"
-    },
-    {
-      "company": "",
-      "description": "Quality Analyst -Domestic TP 3.6 46080 Reviews 0-5 Yrs Gurugram Proven experience in quality analysis and assurance, preferably in a BPO or IT-enabled ... Manual testingQuality assuranceControlAnalysisBlack BoxQuality controlBoxSelenium Webdriver 1 week ago Save",
-      "details": "Quality Analyst -Domestic\nTP\n3.6\n46065 Reviews\n0-5 Yrs\nGurugram\nProven experience in quality analysis and assurance, preferably in a BPO or IT-enabled ...\nManual testingQuality assuranceControlAnalysisBlack BoxQuality controlBoxSelenium Webdriver\n1 week ago\nSave",
-      "found_at": "2026-12-22T11:23:11.853Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Quality Analyst -Domestic",
-      "url": "https://www.naukri.com/job-listings-quality-analyst-domestic-teleperformance-global-business-private-limited-gurugram-0-to-5-years-091226944419"
-    },
-    {
-      "details": "Software Test Engineer\nInnocode Ventures\n4.5\n2 Reviews\n1-2 Yrs\nGurugram\nExperience writing and executing test plans . Experience: 1-2 years . Employment Type: ...\nanalyticalsoftware testingregression testingautomation testingdocumentationmanual testingtest casestest management tool\n3+ weeks ago\nSave",
-      "source": "Naukri",
-      "title": "Software Test Engineer",
-      "url": "https://www.naukri.com/job-listings-software-test-engineer-innocode-ventures-gurugram-1-to-2-years-220926503062",
-      "status": "Found"
-    },
-    {
-      "details": "Manual Tester (Travel/ OTA Domain)\nRarr Technologies\n3.9\n40 Reviews\n2-4 Yrs\nGurugram\nBasic understanding of API testing using Postman is an added advantage. . Good analytic...\nDNSExecutionManual testingAnalyticalTravelManualTrackingOTA\n6 days ago\nSave",
-      "source": "Naukri",
-      "title": "Manual Tester (Travel/ OTA Domain)",
-      "url": "https://www.naukri.com/job-listings-manual-tester-travel-ota-domain-rarr-technologies-gurugram-2-to-4-years-151226501703",
-      "status": "Found"
-    },
-    {
-      "company": "",
-      "description": "Quality Analyst|International TP 3.6 46080 Reviews 1-5 Yrs Gurugram Teleperformance is a leading provider of customer experience management, offering premi... Manual testingQuality assuranceControlAnalysisBlack BoxQuality controlBoxSelenium Webdriver 1 week ago Save",
-      "details": "Quality Analyst|International\nTP\n3.6\n46065 Reviews\n1-5 Yrs\nGurugram\nTeleperformance is a leading provider of customer experience management, offering premi...\nManual testingQuality assuranceControlAnalysisBlack BoxQuality controlBoxSelenium Webdriver\n1 week ago\nSave",
-      "found_at": "2026-12-22T11:23:11.856Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Quality Analyst|International",
-      "url": "https://www.naukri.com/job-listings-quality-analyst-international-teleperformance-global-business-private-limited-gurugram-1-to-5-years-091226945235"
-    },
-    {
-      "company": "",
-      "description": "Subsystem Tester Quest Global 3.4 3865 Reviews 1-6 Yrs Gurugram Collaborate with cross-functional teams to identify and prioritize testing requirement... Regression testingWeb technologiesWeb application testingSoftwareWeb testingWeb applicationBugReporting 1 day ago Save",
-      "details": "Subsystem Tester\nQuest Global\n3.4\n3864 Reviews\n1-6 Yrs\nGurugram\n Collaborate with cross-functional teams to identify and prioritize testing requirement...\nRegression testingWeb technologiesWeb application testingSoftwareWeb testingWeb applicationBugReporting\n1 day ago\nSave",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Subsystem Tester",
-      "url": "https://www.naukri.com/job-listings-subsystem-tester-quest-global-engineering-services-private-limited-gurugram-1-to-6-years-211226502623"
-    },
-    {
-      "details": "AI/ML Model Tester\nInnocode Ventures\n4.5\n2 Reviews\n1-2 Yrs\nGurugram\nExperience designing model test scenarios . Ability to partner with data scientists and...\ntest scenariossoftware testingregression testingautomation testingmanual testingtest casessmoke testingmentoring\n3+ weeks ago\nSave",
-      "source": "Naukri",
-      "title": "AI/ML Model Tester",
-      "url": "https://www.naukri.com/job-listings-ai-ml-model-tester-innocode-ventures-gurugram-1-to-2-years-220926503183",
-      "status": "Found"
-    },
-    {
-      "company": "",
-      "description": "Software Test Engineer Thoughts2Binary 4.4 78 Reviews 3-5 Yrs Gurugram Must Have Skill Set: . 1+ years of experience in testing web applications and mobile ap... IntegrationRegression testingWeb technologiesWeb application testingSoftwareAnalysisWeb testingTest Automation Framework 6 days ago Save",
-      "details": "Software Test Engineer\nThoughts2Binary\n4.4\n78 Reviews\n3-5 Yrs\nGurugram\nMust Have Skill Set: . 1+ years of experience in testing web applications and mobile ap...\nIntegrationRegression testingWeb technologiesWeb application testingSoftwareAnalysisWeb testingTest Automation Framework\n6 days ago\nSave",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Software Test Engineer",
-      "url": "https://www.naukri.com/job-listings-software-test-engineer-thoughts2binary-gurugram-3-to-5-years-281221000349"
-    },
-    {
-      "company": "",
-      "description": "Qa Engineer Happiest Minds Technologies 3.4 1810 Reviews 3-7 Yrs Hybrid - Gurugram, Noida, Delhi / NCR Experience working in an Agile / Scrum environmentRequired Skills. Strong hands-on expe... Software testingSQLQuality assuranceRegression testingFunctionalFunctional testingJava SeleniumAutomation testing 3+ weeks ago Save",
-      "details": "Qa Engineer\nHappiest Minds Technologies\n3.4\n1810 Reviews\n3-7 Yrs\nHybrid - Gurugram, Noida, Delhi / NCR\nExperience working in an Agile / Scrum environmentRequired Skills. Strong hands-on expe...\nSoftware testingSQLQuality assuranceRegression testingFunctionalFunctional testingJava SeleniumAutomation testing\n3+ weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-happiest-minds-technologies-noida-gurugram-delhi-ncr-3-to-7-years-231126006628"
-    },
-    {
-      "company": "",
-      "description": "Test Engineer + R -- US MNC (analytics) US MNC (analytics) Posted by Aspyra Hr Services 3-7 Yrs 10-20 Lacs PA Hybrid - Gurugram, Pune, Bengaluru Roles and ResponsibilitiesDesign, develop, and execute manual test plans, test cases, a... Manual testingQuality assuranceAnalyticsTest case executionApplicationReportingWeb application testingCase 3+ weeks ago Save",
-      "details": "Test Engineer + R -- US MNC (analytics)\nUS MNC (analytics)\nPosted by Aspyra Hr Services\n3-7 Yrs\n10-20 Lacs PA\nHybrid - Gurugram, Pune, Bengaluru\nRoles and ResponsibilitiesDesign, develop, and execute manual test plans, test cases, a...\nManual testingQuality assuranceAnalyticsTest case executionApplicationReportingWeb application testingCase\n3+ weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Test Engineer + R -- US MNC (analytics)",
-      "url": "https://www.naukri.com/job-listings-test-engineer-r-us-mnc-analytics-aspyra-hr-services-pune-gurugram-bengaluru-3-to-7-years-201126020724"
-    },
-    {
-      "company": "",
-      "description": "Manual Tester in Kronos Heptarc 1.7 4 Reviews 3-6 Yrs Gurugram . Configure and maintain Work Rules, Pay Rules, Holiday profiles, Accruals, Attendance,... TrainingPDFNursingStaffingHealthcareSchedulingTechnology solutionsTroubleshooting 3+ weeks ago Save",
-      "details": "Manual Tester in Kronos\nHeptarc\n1.7\n4 Reviews\n3-6 Yrs\nGurugram\n. Configure and maintain Work Rules, Pay Rules, Holiday profiles, Accruals, Attendance,...\nTrainingPDFNursingStaffingHealthcareSchedulingTechnology solutionsTroubleshooting\n3+ weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.858Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Tester in Kronos",
-      "url": "https://www.naukri.com/job-listings-manual-tester-in-kronos-heptarc-talent-acquisition-gurugram-3-to-6-years-210926503516"
-    },
-    {
-      "company": "",
-      "description": "Gold Tester BC Sen Jewellers 4.1 5 Reviews 1-5 Yrs Gurugram Test and verify the purity and quality of gold items. Operate testing equipment a... software testingregression testingautomation testingmanual testingtest casessmoke testingequipmentfunctional testing 3+ weeks ago Save",
-      "details": "Gold Tester\nBC Sen Jewellers\n4.1\n5 Reviews\n1-5 Yrs\nGurugram\n Test and verify the purity and quality of gold items. Operate testing equipment a...\nsoftware testingregression testingautomation testingmanual testingtest casessmoke testingequipmentfunctional testing\n3+ weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.859Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Gold Tester",
-      "url": "https://www.naukri.com/job-listings-gold-tester-b-c-sen-jewellers-gurugram-1-to-5-years-100826501321"
-    },
-    {
-      "company": "",
-      "description": "Manual Test Engineer Lumbini Elite Solutions & Services Posted by Lumbini Elite Solutions & Services 4-7 Yrs Gurugram Design & execute detailed test plans & test cases Perform Functional, Regression, Integ... PostmanManual testingAPIFunctionalFunctional testingJIRASQLAgile Few hours ago Save",
-      "details": "Manual Test Engineer\nLumbini Elite Solutions & Services\nPosted by Lumbini Elite Solutions & Services\n4-7 Yrs\nGurugram\nDesign & execute detailed test plans & test cases Perform Functional, Regression, Integ...\nPostmanManual testingAPIFunctionalFunctional testingJIRASQLAgile\nFew hours ago\nSave",
-      "found_at": "2026-12-22T11:23:11.859Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Test Engineer",
-      "url": "https://www.naukri.com/job-listings-manual-test-engineer-lumbini-elite-solutions-services-gurugram-4-to-7-years-221226017498"
-    },
-    {
-      "company": "",
-      "description": "Qa Engineer Vlink 3.6 196 Reviews 4-6 Yrs 4-7 Lacs PA Gurugram If you're Btech and is an immediate joiner, send your application at umang.jugran@vlink... Software testingAgileFunctional testingAPI TestingFunctionalJIRAQuality assurance engineeringSQL 2 weeks ago Save",
-      "details": "Qa Engineer\nVlink\n3.6\n196 Reviews\n4-6 Yrs\n4-7 Lacs PA\nGurugram\nIf you're Btech and is an immediate joiner, send your application at umang.jugran@vlink...\nSoftware testingAgileFunctional testingAPI TestingFunctionalJIRAQuality assurance engineeringSQL\n2 weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.859Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-vlink-gurugram-4-to-6-years-201126016998"
-    },
-    {
-      "company": "",
-      "description": "Manual Test Engineer SUNWELLS India Posted by Sunwells Oxygen India 5-8 Yrs Gurugram Job Summary . We are looking for an experienced Manual Testing Engineer with 5 - 8 year... FunctionalManualHealthcareHealthcare DomainDevice testingMedicalRegressionDevices 5 days ago Save",
-      "details": "Manual Test Engineer\nSUNWELLS India\nPosted by Sunwells Oxygen India\n5-8 Yrs\nGurugram\nJob Summary . We are looking for an experienced Manual Testing Engineer with 5 - 8 year...\nFunctionalManualHealthcareHealthcare DomainDevice testingMedicalRegressionDevices\n5 days ago\nSave",
-      "found_at": "2026-12-22T11:23:11.859Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Test Engineer",
-      "url": "https://www.naukri.com/job-listings-manual-test-engineer-sunwells-oxygen-india-gurugram-5-to-8-years-171226010457"
-    },
-    {
-      "company": "",
-      "description": "Telecom Tester Amantya Technologies 3.7 330 Reviews 4-9 Yrs Gurugram Amantya Technologies is looking for Telecom Tester to join our dynamic team and embar... performance testingsoftware testingregression testingautomation testingtest casesmanual testingtest scriptsdo 3+ weeks ago Save",
-      "details": "Telecom Tester\nAmantya Technologies\n3.7\n330 Reviews\n4-9 Yrs\nGurugram\n Amantya Technologies is looking for Telecom Tester to join our dynamic team and embar...\nperformance testingsoftware testingregression testingautomation testingtest casesmanual testingtest scriptsdo\n3+ weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.751Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Telecom Tester",
-      "url": "https://www.naukri.com/job-listings-telecom-tester-amantya-technologies-gurugram-4-to-9-years-140224501455"
-    },
-    {
-      "company": "",
-      "description": "Quality Assurance (QA) Engineer Excel Net Solutions 3.2 22 Reviews 4-9 Yrs Gurugram Required Experience . Good Analytical skill, Communication skill, Proactive, Capability... Regression testingSystem testingQualityQuality assuranceAssuranceManagementEngineeringFunctional testing 3 weeks ago Save",
-      "details": "Quality Assurance (QA) Engineer\nExcel Net Solutions\n3.2\n22 Reviews\n4-9 Yrs\nGurugram\nRequired Experience . Good Analytical skill, Communication skill, Proactive, Capability...\nRegression testingSystem testingQualityQuality assuranceAssuranceManagementEngineeringFunctional testing\n3 weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.751Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Quality Assurance (QA) Engineer",
-      "url": "https://www.naukri.com/job-listings-quality-assurance-qa-engineer-excel-net-solutions-pvt-ltd-gurugram-4-to-9-years-251126501584"
-    },
-    {
-      "company": "",
-      "description": "Quality Analyst Mobifly 3.0 71 Reviews 4-6 Yrs Gurugram Conduct thorough quality audits to ensure compliance with industry standards and compa... CallingFunctionalAutomation testingSoftwareBoxAPIQuality analysisWebdriver 3+ weeks ago Save",
-      "details": "Quality Analyst\nMobifly\n3.0\n71 Reviews\n4-6 Yrs\nGurugram\n Conduct thorough quality audits to ensure compliance with industry standards and compa...\nCallingFunctionalAutomation testingSoftwareBoxAPIQuality analysisWebdriver\n3+ weeks ago\nSave",
-      "found_at": "2026-12-22T11:23:11.751Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Quality Analyst",
-      "url": "https://www.naukri.com/job-listings-quality-analyst-mobifly-gurugram-4-to-6-years-100626505618"
-    },
-    {
-      "company": "",
-      "description": "Test Engineer Allime Tech Solutions 5.0 2 Reviews 5-8 Yrs Gurugram Experience: 5 to 8 Years. Qualification: BE / B.TECH / ME / M.TECH / BCA / MCA / BSC / ... Regression testingSmoke testingReportingSelenium WebdriverTest casesEngineeringGUIFunctional testing 1 week ago Save",
-      "details": "Test Engineer\nAllime Tech Solutions\n5.0\n2 Reviews\n5-8 Yrs\nGurugram\nExperience: 5 to 8 Years. Qualification: BE / B.TECH / ME / M.TECH / BCA / MCA / BSC / ...\nRegression testingSmoke testingReportingSelenium WebdriverTest casesEngineeringGUIFunctional testing\n1 week ago\nSave",
-      "found_at": "2026-12-22T11:23:11.751Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Test Engineer",
-      "url": "https://www.naukri.com/job-listings-test-engineer-allime-tech-solutions-gurugram-5-to-8-years-111226501509"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer Automation & Manual Testing Innospark Ai 4.6 4 Reviews 3-8 Yrs Hybrid - Gurugram(Dwarka Expressway) Position SummaryWe are looking for a hands-on QA engineer with strong experience in bo... Manual testingAPIAPI TestingWeb testingAutomationQA automationSoftware testingApplication testing 6 days ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer Automation & Manual Testing",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-automation-manual-testing-innospark-ai-gurugram-3-to-8-years-161226015596"
-    },
-    {
-      "company": "",
-      "description": "Software Test Engineer Easemytrip 3.4 733 Reviews 2-7 Yrs Remote Preferred candidate profile: . Agile / Scrum Proficiency : Possess a deep understanding... Software QAManual TestingJIRABug ReportingTestingTest EngineeringWriting Test CasesBug Life Cycle 3 days ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Software Test Engineer",
-      "url": "https://www.naukri.com/job-listings-software-test-engineer-easemytrip-com-gurugram-2-to-7-years-220424001220"
-    },
-    {
-      "company": "",
-      "description": "Qa Engineer Prozo Distribution 3.5 315 Reviews 3-7 Yrs Gurugram, Panchkula Participate in requirement discussions with the D2C Freight business team and engineeri... AutomationPythonSoftware testingArtificial IntelligenceAPI TestingWarehouseJIRAQuality assurance engineering 2 weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-prozo-distribution-panchkula-gurugram-3-to-7-years-201126012226"
-    },
-    {
-      "company": "",
-      "description": "Tester - Meter testing and calibration Yadav Measurements 4.1 99 Reviews 4-6 Yrs Gurugram Yadav Measurements is looking for Tester - Meter testing and calibration to join our dy... selenium testingsoftware testingregression testingtest case executionautomation testingcucumbertest casesmanual testing 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.751Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Tester - Meter testing and calibration",
-      "url": "https://www.naukri.com/job-listings-tester-meter-testing-and-calibration-yadav-measurements-gurugram-4-to-6-years-120626505155"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer (Automation & Manual Testing) Tyreplex 2.6 12 Reviews 2-5 Yrs Gurugram . Hands-on experience with manual testing on web-based and mobile applications (iOS & A... Manual testingTesting toolsFunctional testingJavascriptPerformance testingAgileSeleniumInformation technology 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer (Automation & Manual Testing)",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-automation-manual-testing-tyreplex-gurugram-2-to-5-years-130924503257"
-    },
-    {
-      "company": "",
-      "description": "Manual Test Engineer Expleo3.61536 reviews Navi Mumbai Manual testing Functional testing Quality assurance Functional Assurance Manual functional testing SDLC Software testing Posted 6 days ago",
-      "found_at": "2026-12-22T10:39:59.078Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Test Engineer",
-      "url": "https://www.naukri.com/job-listings-manual-test-engineer-expleo-navi-mumbai-3-to-6-years-161226021091"
-    },
-    {
-      "company": "",
-      "description": "Senior Software Tester - Manual & Automation Trawex Technologies4.5177 reviews Remote Manual QA testing Test engineering Senior Automation testing Application testing Quality assurance engineering Quality Posted 27 days ago",
-      "found_at": "2026-12-22T10:39:59.078Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Senior Software Tester - Manual & Automation",
-      "url": "https://www.naukri.com/job-listings-senior-software-tester-manual-automation-trawex-technologies-bengaluru-3-to-6-years-091224014303"
-    },
-    {
-      "company": "",
-      "description": "Qa Engineer Virtusa3.57196 reviews Hybrid - Hyderabad, Chennai, Bengaluru Automation Automation testing Performance testing Quality assurance API API Testing Quality assurance engineering Performance Posted 5 days ago",
-      "found_at": "2026-12-22T10:39:59.078Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-virtusa-hyderabad-chennai-bengaluru-4-to-6-years-171226013793"
-    },
-    {
-      "company": "",
-      "description": "Manual Test Engineer Sunbrilo Technology4.281 reviews Bengaluru Posted 28 days ago",
-      "found_at": "2026-12-22T10:39:59.078Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Test Engineer",
-      "url": "https://www.naukri.com/job-listings-manual-test-engineer-sunbrilo-technology-bengaluru-2-to-6-years-241126014888"
-    },
-    {
-      "company": "",
-      "description": "Qa Test Engineer Red Rock It Solutions3.815 reviews Hyderabad(Kondapur) Regression Agile SQL STLC Software testing Quality assurance Agile methodology Regression testing Posted 29 days ago",
-      "found_at": "2026-12-22T10:39:59.078Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Test Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-test-engineer-red-rock-it-solutions-hyderabad-0-to-1-years-171126023637"
-    },
-    {
-      "company": "",
-      "description": "Manual Tester Qapitol Qa 3.5179 reviews Gurugram Posted 22 days ago",
-      "found_at": "2026-12-22T10:39:59.078Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Tester",
-      "url": "https://www.naukri.com/job-listings-manual-tester-qapitol-qa-gurugram-2-to-4-years-301126020379"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer Training Basket 3.719 reviews Noida Posted 27 days ago",
-      "found_at": "2026-12-22T10:39:59.079Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-training-basket-noida-1-to-3-years-251126502097"
-    },
-    {
-      "company": "",
-      "description": "Qa Tester Client of Viable Search C... Posted by Viable Search Consultants Gurugram Posted 29 days ago",
-      "found_at": "2026-12-22T10:39:59.079Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Tester",
-      "url": "https://www.naukri.com/job-listings-qa-tester-viable-search-consultants-gurugram-1-to-4-years-240926024167"
-    },
-    {
-      "company": "",
-      "description": "Api Tester 2-4 Yrs Gurugram Posted 21 days ago",
-      "found_at": "2026-12-22T10:40:33.578Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Api Tester",
-      "url": "https://www.naukri.com/job-listings-api-tester-qapitol-qa-gurugram-2-to-4-years-011226014181"
-    },
-    {
-      "company": "",
-      "description": "Api Tester 2-4 Yrs Gurugram Posted 20 days ago",
-      "found_at": "2026-12-22T10:40:33.578Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Api Tester",
-      "url": "https://www.naukri.com/job-listings-api-tester-qapitol-qa-gurugram-2-to-4-years-021226016787"
-    },
-    {
-      "company": "",
-      "description": "Api Tester 2-4 Yrs Gurugram Posted 21 days ago",
-      "found_at": "2026-12-22T10:40:33.578Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Api Tester",
-      "url": "https://www.naukri.com/job-listings-api-tester-qapitol-qa-gurugram-2-to-4-years-011226010941"
-    },
-    {
-      "company": "",
-      "description": "Tester Agrotech Risk 1.6 8 Reviews 2-5 Yrs Noida Agrotech risk pvt ltd. is looking for Tester to join our dynamic team and embark on a r... software testingregression testingtest case executionautomation testingtest casesmanual testingselenium webdriverautomated test scripts 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.892Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Tester",
-      "url": "https://www.naukri.com/job-listings-tester-agrotech-risk-pvt-ltd-noida-2-to-5-years-090724502047"
-    },
-    {
-      "company": "",
-      "description": "Manual Test Engineer - Web WRS Info India 3-5 Yrs Noida Involved in preparing Test Cases covering Functional, UI, and Testing modules and repor... FunctionalpreparingTestDocumentsAgiledataseCasesmethodology 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.855Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Test Engineer - Web",
-      "url": "https://www.naukri.com/job-listings-manual-test-engineer-web-deals4loans-noida-3-to-5-years-040516500475"
-    },
-    {
-      "company": "",
-      "description": "SAP TESTING - Manual Tester , Unix & SQL Global Infotech Solution 4.9 4 Reviews 2-5 Yrs Noida Global Infotech Solution is looking for SAP TESTING - Manual Tester , Unix & SQL to joi... software testingregression testingautomation testingdefect trackingmanual testingtest casestest scriptstest case creation 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.855Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "SAP TESTING - Manual Tester , Unix & SQL",
-      "url": "https://www.naukri.com/job-listings-sap-testing-manual-tester-unix-sql-global-infotech-solution-noida-2-to-5-years-110724502524"
-    },
-    {
-      "company": "",
-      "description": "Manual Tester JD Searchurcollege 1.7 3 Reviews 2-7 Yrs New Delhi Translate application storyboards and use cases into functional applications. Writing t... ScalabilityAssuranceQuality managementManual testingQualityManagementQuality assuranceCase 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.856Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Tester JD",
-      "url": "https://www.naukri.com/job-listings-manual-tester-jd-searchurcollege-new-delhi-2-to-7-years-260419501456"
-    },
-    {
-      "company": "",
-      "description": "Software Testing Engineer Nextgenvision Technology 4.6 83 Reviews 2-7 Yrs Noida 2 years of strong QA experience. Analyzing the requirements from clients, arranging Tes... Software testingSQL queriesAutomation testingTest case executionWeb servicesManual testingDefect trackingFunctional testing 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.856Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Software Testing Engineer",
-      "url": "https://www.naukri.com/job-listings-software-testing-engineer-nextgenvision-technology-noida-2-to-7-years-240220500869"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer Buddy4study 3.1 68 Reviews 3-6 Yrs 4-6.5 Lacs PA Noida(Sector 59) Experience: 3-6 Years 3 6 years of hands-on experience in Software QA / TestingPractica... Selenium TestingAgile methodologyCdDBMSAutomationFunctional testingSQLFunctional 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.892Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-buddy4study-noida-3-to-6-years-271126028905"
-    },
-    {
-      "company": "",
-      "description": "Manual Tester Idreambiz 3.1 25 Reviews 2-6 Yrs New Delhi(ITO) We are looking for a Manual Tester with experience in fintech or digital lending applic... Software testingKYCFunctionalFunctional testingManual functional testingAPI TestingAPIManual 2 weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.857Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Tester",
-      "url": "https://www.naukri.com/job-listings-manual-tester-idreambiz-new-delhi-2-to-6-years-031226020331"
-    },
-    {
-      "company": "",
-      "description": "SAP TESTING - Manual Tester +Unix + SQL Saral Infotech 4.3 19 Reviews 3-5 Yrs Noida Experience with Unix operating system and SQL database management systems database managementemerging technologiessapsoftware testingoperating systemmanual testingagileagile development 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.857Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "SAP TESTING - Manual Tester +Unix + SQL",
-      "url": "https://www.naukri.com/job-listings-sap-testing-manual-tester-unix-sql-saral-infotech-solution-noida-3-to-5-years-110326504230"
-    },
-    {
-      "company": "",
-      "description": "Manual Tester - HR Domain -WFO - Night shift Vensure 3.5 221 Reviews 4-8 Yrs Noida, Hyderabad Shifts: 6:00PM - 3:00AM(Split shift). WFO(Monday -Friday)Required Skills & Qualificatio... Manual QAPayrollBenefitsSoftware testingWfoDNSManual testingQuality assurance 2 weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.893Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manual Tester - HR Domain -WFO - Night shift",
-      "url": "https://www.naukri.com/job-listings-manual-tester-hr-domain-wfo-night-shift-vensure-noida-hyderabad-4-to-8-years-160926046527"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer (Manual + Automation) Leading Client Posted by Consultbae 2-5 Yrs Gurugram Shift timings: 2pm-10pm. Job Summary Qualifications . Bachelors degree in Computer Scie... Regression testingJavascriptToolsProgramSDLCTesting toolsQualityQuality assurance 3 weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer (Manual + Automation)",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-manual-automation-consultbae-india-private-limited-gurugram-2-to-5-years-261026902770"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer (Manual Testing) Doorstep 2-7 Yrs Noida Minimum 2 years of experience in manual testing with a strong understanding of software... Service deliveryQAManual testingWeb technologiesTest casesService qualityQuality assurance engineeringQuality assurance 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.892Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer (Manual Testing)",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-manual-testing-doorstep-noida-2-to-7-years-230626502048"
-    },
-    {
-      "company": "",
-      "description": "Senior Test Engineer Net Connect 2.9 740 Reviews 3-6 Yrs Noida 3-6 years of professional software testing / QA experience Strong experience in Manual,... Regression testingSystem testingSystem integrationUnixOracleIntegration testingMongoDBAcceptance testing 2 weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.892Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Senior Test Engineer",
-      "url": "https://www.naukri.com/job-listings-senior-test-engineer-net-connect-noida-3-to-6-years-071226029187"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer (Manual + Automation) Paxcom India 3.1 95 Reviews 3-7 Yrs Hybrid - Gurugram, Mohali Strong experience with Database testing and writing scripts3 6 yrs of exp in Manual & A... MavenQuality assurance engineeringQuality assuranceRestJenkinsSQLDatabase testingAPI 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer (Manual + Automation)",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-manual-automation-paxcom-india-mohali-gurugram-3-to-7-years-181126020891"
-    },
-    {
-      "company": "",
-      "description": "Senior Testing Specialist Alight 3.1 678 Reviews 4-6 Yrs Gurugram, Noida, Chennai Bachelor s degree in Computer Science, MIS, Engineering, Math, or a related field, or e... SeniorFunctionalFunctional testingAi SolutionsArtificial IntelligenceSQLSoftware testingDatabase testing 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Senior Testing Specialist",
-      "url": "https://www.naukri.com/job-listings-senior-testing-specialist-alight-noida-chennai-gurugram-4-to-6-years-171226034117"
-    },
-    {
-      "company": "",
-      "description": "Mobile QA Automation Engineer Vasco Data Security 3-8 Yrs Noida You have experience in mobile test frameworks and enough fluency in the SDK code to wri... Mobile developmentGitlab CIKotlinMobile SecurityMaintenanceQuality assuranceCloudCloud Testing 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.893Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Mobile QA Automation Engineer",
-      "url": "https://www.naukri.com/job-listings-mobile-qa-automation-engineer-vasco-data-security-noida-3-to-8-years-201126504000"
-    },
-    {
-      "company": "",
-      "description": "Senior Engineer Comviva 2.8 1192 Reviews 3-5 Yrs Gurugram Minimum 2 years of experience writing automation scripts . Strong understanding and exp... ManualProgramSeniorAutomation testingJIRAMaintenanceSelenium WebdriverAi Solutions 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Senior Engineer",
-      "url": "https://www.naukri.com/job-listings-senior-engineer-comviva-technologies-limited-gurugram-3-to-5-years-181126501277"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer Scikiq 3.7 4 Reviews 4-6 Yrs Gurugram Location: Gurgaon (Work from Office Only) . 5 Days work from officeExperience: 4-6 Year... Security testingSeleniumFrameworkAutomationAutomation FrameworkPerformance testingQuality assuranceSecurity Just now Save",
-      "found_at": "2026-12-22T11:23:11.933Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-scikiq-gurugram-4-to-6-years-221226502548"
-    },
-    {
-      "company": "",
-      "description": "Senior Testing Specialist Alight 3.1 678 Reviews 4-6 Yrs 6-13 Lacs PA Gurugram, Noida, Chennai Bachelors degree in Computer Science, MIS, Engineering, Math, or a related field, or eq... AnalysisSeniorFunctionalToolsFunctional testingTest analysisAi SolutionsArtificial Intelligence 1 week ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Senior Testing Specialist",
-      "url": "https://www.naukri.com/job-listings-senior-testing-specialist-alight-noida-gurugram-chennai-4-to-6-years-141226023417"
-    },
-    {
-      "company": "",
-      "description": "QA Lead ( Automation + Manual ) Smalsus Infolabs 2.0 32 Reviews 4-7 Yrs Noida You should have experience in both manual and automation testing, with proficiency in J... AutomationAutomation testingQuality standardsManager Quality AssuranceQA LeadManualSeleniumQuality 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.893Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Lead ( Automation + Manual )",
-      "url": "https://www.naukri.com/job-listings-qa-lead-automation-manual-smalsus-infolabs-pvt-ltd-noida-4-to-7-years-140526503640"
-    },
-    {
-      "company": "",
-      "description": "QA Engineer (Boomi Integration + Manual & Automation Testing) MetaDesign Solutions (MDS) 3.4 71 Reviews 4-5 Yrs Gurugram We are looking for a skilled QA Engineer with 4-5 years of experience in Manual Testing... Benefits administrationManual testingAPIAccessibility testingBoomiAPI TestingCI Cd PipelineIntegration testing 3 weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "QA Engineer (Boomi Integration + Manual & Automation Testing)",
-      "url": "https://www.naukri.com/job-listings-qa-engineer-boomi-integration-manual-automation-testing-metadesign-solutions-gurugram-4-to-5-years-011226500944"
-    },
-    {
-      "company": "",
-      "description": "Qa Manual Test Engineer Smart Energy Water 2.4 246 Reviews 5-7 Yrs Greater Noida Able to prepare and maintain the requirement traceability matrix at all phases of Softw... Regression TestingDatabase TestingManual TestingFunctional TestingAPI TestingBug Life CycleSQL QueriesJIRA 1 week ago Save",
-      "found_at": "2026-12-22T11:23:11.893Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Qa Manual Test Engineer",
-      "url": "https://www.naukri.com/job-listings-qa-manual-test-engineer-smart-energy-water-greater-noida-5-to-7-years-180926018293"
-    },
-    {
-      "company": "",
-      "description": "Data Manual QA Engineer Rarr Technologies 3.9 40 Reviews 5-8 Yrs Gurugram Proven experience working on high-traffic and large-scale software products, ensuring d... data manipulationdata processingazure synapseazure data factorycloud platformanalyticscloudcase management 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Data Manual QA Engineer",
-      "url": "https://www.naukri.com/job-listings-data-manual-qa-engineer-rarr-technologies-gurugram-5-to-8-years-260826503712"
-    },
-    {
-      "company": "",
-      "description": "Senior Test Engineer QKTech 3.2 1752 Reviews 3-5 Yrs Gurugram Experience in validating Backend functionality, business logic, and API responses. . St... SeniorInsuranceManagementJSONData validationHTTPHealth insuranceClaims 1 day ago Save",
-      "found_at": "2026-12-22T11:23:11.933Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Senior Test Engineer",
-      "url": "https://www.naukri.com/job-listings-senior-test-engineer-qualitykiosk-gurugram-3-to-5-years-211226505258"
-    },
-    {
-      "company": "",
-      "description": "Support Staff Anand And Company 2.9 39 Reviews 1-5 Yrs Gurugram Provide exceptional customer service and support to clients. Manage and resolve comple... computer operatingmis reportingback officeadministrationoffice assistanceaccountingexceldata entry operation 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.933Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Support Staff",
-      "url": "https://www.naukri.com/job-listings-support-staff-anand-and-company-gurugram-1-to-5-years-240626502431"
-    },
-    {
-      "company": "",
-      "description": "Support Staff Mascop Facility Services 3-5 Yrs Gurugram As a Support Staff member, you will play a crucial role in providing assistance and s... back office operationsback officeadministrationcustomer servicecustomer careoffice assistancesalescustomer support 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.933Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Support Staff",
-      "url": "https://www.naukri.com/job-listings-support-staff-mascop-facility-services-pvt-ltd-gurugram-3-to-5-years-200526504562"
-    },
-    {
-      "company": "",
-      "description": "Warehouse Supervisor Ecommerce Fulfilment Logic Etail Pvt Ltd 3-8 Yrs 3.25-3.75 Lacs PA Gurugram(Hero Honda Chowk) Supervise a team of 6 8 packers, pickers and helpers: daily work allocation, shift plan... Warehouse operationsWMSOperationsWarehouseMarket PlaceE-commerceManagementWarehouse management Just now Save",
-      "found_at": "2026-12-22T11:23:11.933Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Warehouse Supervisor Ecommerce Fulfilment",
-      "url": "https://www.naukri.com/job-listings-warehouse-supervisor-ecommerce-fulfilment-logic-etail-pvt-ltd-gurugram-3-to-8-years-221226025261"
-    },
-    {
-      "company": "",
-      "description": "Sr. Executive Vinsum axpress 3.3 263 Reviews 3-8 Yrs Gurugram . Graduate in any discipline. . Graduation in Logistics, Supply Chain Management or Ope... ManagementTransportationTime TrackingDispatchShipmentERPTimeLogistics 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Sr. Executive",
-      "url": "https://www.naukri.com/job-listings-sr-executive-vinsum-axpress-india-private-limited-gurugram-3-to-8-years-171226502006"
-    },
-    {
-      "company": "",
-      "description": "Assistant Warehouse Manager California Burrito 3.7 150 Reviews 1-6 Yrs Gurugram Proven experience as an Assistant Warehouse Manager or in a similar inventory and logis... SupplyInboundWarehouse operationsInventoryProcurementSupply chainRetailWarehouse 1 week ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Assistant Warehouse Manager",
-      "url": "https://www.naukri.com/job-listings-assistant-warehouse-manager-california-burrito-gurugram-1-to-6-years-101226501396"
-    },
-    {
-      "company": "",
-      "description": "Traffic Incharge Vinsum axpress 3.3 263 Reviews 2-7 Yrs Gurugram . Graduate in any discipline . Graduation in Logistics, Supply Chain Management, or Tra... Team managementManagementDrivesTransportationRoute3DispatchShipmentERP 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Traffic Incharge",
-      "url": "https://www.naukri.com/job-listings-traffic-incharge-vinsum-axpress-india-private-limited-gurugram-2-to-7-years-171226502001"
-    },
-    {
-      "company": "",
-      "description": "Warehousing & Transportation Solution Engineer Hexalog 4.4 27 Reviews 2-5 Yrs Gurugram, Farrukhnagar Resource Planning: Estimate manpower requirements by shift, process and volume Preferre... Route3Network designCapacityLayoutOptimizationWarehouseCostingExcel 1 week ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Warehousing & Transportation Solution Engineer",
-      "url": "https://www.naukri.com/job-listings-warehousing-transportation-solution-engineer-hexalog-farrukhnagar-gurugram-2-to-5-years-091226010144"
-    },
-    {
-      "company": "",
-      "description": "Software Engineer in Testing - Guidewire Epam Systems 3.7 2603 Reviews 4-8 Yrs Gurugram, Coimbatore, Bengaluru Candidate should be open to work 5 days from EPAM office / Client officeCandidate must ... APIQualityJIRASQLPropertyInterpersonalInterpersonal SkillInterpersonal skills 1 day ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Software Engineer in Testing - Guidewire",
-      "url": "https://www.naukri.com/job-listings-software-engineer-in-testing-guidewire-epam-systems-gurugram-coimbatore-bengaluru-4-to-8-years-051126025402"
-    },
-    {
-      "company": "",
-      "description": "MIS Executive Vinsum axpress 3.3 263 Reviews 5-10 Yrs Gurugram Graduate in any discipline B.Com, BBA, BCA, BA, or equivalent. Certification in Adv... ClientReportingData collectionAnalyticsData analyticsExcel ReportingFormattingCommunication skills 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "MIS Executive",
-      "url": "https://www.naukri.com/job-listings-mis-executive-vinsum-axpress-india-private-limited-gurugram-5-to-10-years-171226502090"
-    },
-    {
-      "company": "",
-      "description": "System Engineer Prominent Management Solutions 2-6 Yrs 10-20 Lacs PA Gurugram Troubleshoot issues related to data validation and RTS integration in mobile robots. Jo... AmrCompensationSystemRtsSystem engineeringData validationCommissioningRobotics 1 day ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "System Engineer",
-      "url": "https://www.naukri.com/job-listings-system-engineer-prominent-management-solutions-gurugram-2-to-6-years-211226012215"
-    },
-    {
-      "company": "",
-      "description": "Product Solutions Specialist (Enterprise SaaS & RFID) Rfid4u It Solutions 3.9 18 Reviews 4-7 Yrs Gurugram(Sector 44) Cross-Functional Coordination (Shift Handovers) - Participate in daily shift-handover m... PostmanProduct DemonstrationSQLEnterpriseJIRARestEnterprise portalSupply chain management 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Product Solutions Specialist (Enterprise SaaS & RFID)",
-      "url": "https://www.naukri.com/job-listings-product-solutions-specialist-enterprise-saas-rfid-rfid4u-it-solutions-gurugram-4-to-7-years-231126007193"
-    },
-    {
-      "company": "",
-      "description": "Custom Software Engineer Accenture 3.7 87032 Reviews 5-10 Yrs Gurugram Minimum 5 year(s) of experience is required. Educational Qualification: 15 years full t... AbapObjectSoftwareGCPGoogleAgile methodologyMigrationPlanning 5 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Custom Software Engineer",
-      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-171226920037"
-    },
-    {
-      "company": "",
-      "description": "Full Stack Engineer Accenture 3.7 87032 Reviews 5-10 Yrs Gurugram Project Role : Full Stack EngineerProject Role Description : Responsible for developing... UXProduct qualityUsageSoftwareLanguagesCsvDevelopmentSystem software 5 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Full Stack Engineer",
-      "url": "https://www.naukri.com/job-listings-full-stack-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-171226919919"
-    },
-    {
-      "company": "",
-      "description": "Full Stack Engineer Accenture 3.7 87032 Reviews 5-10 Yrs Gurugram Minimum 5 year(s) of experience is required. Educational Qualification: 15 years full t... UXUsageSoftwareCsvSystem ValidationDevelopmentSystem softwareSoftware development 1 day ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Full Stack Engineer",
-      "url": "https://www.naukri.com/job-listings-full-stack-engineer-accenture-solutions-pvt-ltd-gurugram-5-to-10-years-211226915322"
-    },
-    {
-      "company": "",
-      "description": "Manhattan Active Extension Developer (MAWM / MAO) Espire Infolabs 2.0 553 Reviews 4-9 Yrs Remote Job Title: Manhattan Active Extension Developer (MAWM / MAO) Experience: 4+ Years in ... DevelopmentOrder management systemWarehouse management systemWarehouseSystemManagementDesignWMS 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
-      "location": "",
-      "source": "Naukri",
-      "status": "Found",
-      "title": "Manhattan Active Extension Developer (MAWM / MAO)",
-      "url": "https://www.naukri.com/job-listings-manhattan-active-extension-developer-mawm-mao-espire-infolabs-gurugram-4-to-9-years-181226022782"
-    },
     {
       "company": "",
       "description": "Technology Platform Engineer Accenture 3.7 87032 Reviews 5-10 Yrs Gurugram Project Role : Technology Platform EngineerProject Role Description : Creates productio... MigrationProgramUnixLinuxReconciliationPerformance tuningDBMSAutomation 6 days ago Save",
@@ -754,8 +14,8 @@
     },
     {
       "company": "",
-      "description": "Deputy Manager Logistics RSPL Group 4.0 4133 Reviews 5-8 Yrs Gurugram(Sector 44) Preferred Skillset - SAP (SD / MM/WM / EWM), WMS & TMS . Systems Travelling - Travellin... OtbTradeInventory planningOperationsTmsInventory managementCFADistribution 3 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
+      "description": "Deputy Manager Logistics RSPL Group 4.0 4138 Reviews 5-8 Yrs Gurugram(Sector 44) Preferred Skillset - SAP (SD / MM/WM / EWM), WMS & TMS . Systems Travelling - Travellin... OtbTradeInventory planningOperationsTmsInventory managementCFADistribution 4 days ago Save",
+      "found_at": "2026-12-23T03:48:08.160Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -764,8 +24,8 @@
     },
     {
       "company": "",
-      "description": "Senior Lead AI Scientist ZS 2.9 3287 Reviews 5-10 Yrs Gurugram, Pune, Bengaluru Experience with deep learning frameworks like TensorFlow or PyTorch. Artificial IntelligenceMicrosoftOperationsOperatingHPLCDevelopmentTypingAnalytics 4 days ago Save",
-      "found_at": "2026-12-22T11:23:11.934Z",
+      "description": "Senior Lead AI Scientist ZS 2.9 3290 Reviews 5-10 Yrs Gurugram, Pune, Bengaluru Experience with deep learning frameworks like TensorFlow or PyTorch. Artificial IntelligenceMicrosoftOperationsOperatingHPLCDevelopmentTypingAnalytics 5 days ago Save",
+      "found_at": "2026-12-23T03:48:05.826Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -775,7 +35,7 @@
     {
       "company": "",
       "description": "Support Staff Mascop Facility Services 3-5 Yrs New Delhi As a Support Staff member, you will play a crucial role in providing assistance and s... back office operationsback officeadministrationcustomer servicecustomer careoffice assistancesalescustomer support 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:08.022Z",
+      "found_at": "2026-12-23T03:48:08.158Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -785,7 +45,7 @@
     {
       "company": "",
       "description": "Support Staff Mascop Facility Services 3-5 Yrs Noida As a Support Staff member, you will play a crucial role in providing assistance and s... back office operationsback officeadministrationcustomer servicecustomer careoffice assistancesalescustomer support 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:08.023Z",
+      "found_at": "2026-12-23T03:48:08.158Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -795,7 +55,7 @@
     {
       "company": "",
       "description": "Support Staff Mascop Facility Services 3-5 Yrs Ghaziabad As a Support Staff member, you will play a crucial role in providing assistance and s... back office operationsback officeadministrationcustomer servicecustomer careoffice assistancesalescustomer support 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:08.023Z",
+      "found_at": "2026-12-23T03:48:08.158Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -815,7 +75,7 @@
     {
       "company": "",
       "description": "IT Assistants Professional Mayur Public School 2.0 24 Reviews 2-6 Yrs New Delhi Requirement: Candidate should have a good knowledge of school ERP, Udise+ Portal... cost reductionerppythonsapprocess developmentdata validationwarehouse managementscale up 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:08.026Z",
+      "found_at": "2026-12-23T03:48:08.158Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -825,7 +85,7 @@
     {
       "company": "",
       "description": "Account Executive I B2B SaaS I Mid Market Sales | WMS Saas Based SCM Company Posted by Intelli Search Services 2-5 Yrs 10-12 Lacs PA Hybrid - Noida Required Skills & Experience Knowledge of ERP, WMS, TMS, Supply Chain or Logistics SaaS... New business developmentBusiness developmentProduct DemonstrationLead generationManagementTmsSAAS SalesConsultative sales 3+ weeks ago Save",
-      "found_at": "2026-12-22T11:23:08.029Z",
+      "found_at": "2026-12-23T03:48:08.158Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -834,8 +94,8 @@
     },
     {
       "company": "",
-      "description": "Salesforce QA Quarks Technosoft 3.7 219 Reviews 4-7 Yrs Noida The ideal candidate should possess strong functional knowledge . of the Salesforce ecos... SalesforceDebuggingQA automationQualityQuality testingFrameworkAutomationSoftware testing Just now Save",
-      "found_at": "2026-12-22T11:23:08.029Z",
+      "description": "Salesforce QA Quarks Technosoft 3.7 219 Reviews 4-7 Yrs Noida The ideal candidate should possess strong functional knowledge . of the Salesforce ecos... SalesforceDebuggingQA automationQualityQuality testingFrameworkAutomationSoftware testing 1 day ago Save",
+      "found_at": "2026-12-23T03:48:08.158Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -844,8 +104,8 @@
     },
     {
       "company": "",
-      "description": "Blue Yonder Development-PAN INDIA Symphoni Hr 4-9 Yrs Hybrid - Delhi / NCR, Chennai, Mumbai (All Areas) Key Skills Required: . Blue Yonder WMS . MOCA . Java You should be comfortable working ... DevelopmentWarehouse management systemWarehouseSystemManagementWMSWarehouse managementMoca 4 days ago Save",
-      "found_at": "2026-12-22T11:23:08.031Z",
+      "description": "Blue Yonder Development-PAN INDIA Symphoni Hr 4-9 Yrs Hybrid - Delhi / NCR, Chennai, Mumbai (All Areas) Key Skills Required: . Blue Yonder WMS . MOCA . Java You should be comfortable working ... DevelopmentWarehouse management systemWarehouseSystemManagementWMSWarehouse managementMoca 5 days ago Save",
+      "found_at": "2026-12-23T03:48:08.159Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -854,8 +114,8 @@
     },
     {
       "company": "",
-      "description": "Governance Lead Team Computers 3.6 2931 Reviews 4-7 Yrs Noida style=\"background: #fff;\">Governance Lead Location: Noida, Uttar Pradesh, India ... QualityMonitoringOperationsMicrosoftData validationMetadataReconciliationInformatica 1 day ago Save",
-      "found_at": "2026-12-22T11:23:08.032Z",
+      "description": "Governance Lead Team Computers 3.6 2933 Reviews 4-7 Yrs Noida style=\"background: #fff;\">Governance Lead Location: Noida, Uttar Pradesh, India ... QualityMonitoringOperationsMicrosoftData validationMetadataReconciliationInformatica 1 day ago Save",
+      "found_at": "2026-12-23T03:48:08.159Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -874,8 +134,8 @@
     },
     {
       "company": "",
-      "description": "Qa Engineer Prohuman Technology 3-5 Yrs 3-7.5 Lacs PA Gurugram Strong hands-on experience with Selenium, Playwright or another modern automation frame... RestPostmanSeleniumAutomation testingQuality assuranceQuality assurance engineeringJenkinsJIRA 1 day ago Save",
-      "found_at": "2026-12-22T11:23:11.907Z",
+      "description": "Qa Engineer Prohuman Technology Gurugram Posted 1 day ago",
+      "found_at": "2026-12-22T12:07:02.699Z",
       "location": "",
       "source": "Naukri",
       "status": "Found",
@@ -891,6 +151,856 @@
       "status": "Found",
       "title": "Performance Testing",
       "url": "https://www.naukri.com/job-listings-performance-testing-han-digital-solution-panipat-yamunanagar-faridabad-sonipat-gurugram-hisar-4-to-8-years-221125501644"
+    },
+    {
+      "company": "",
+      "description": "Customer Care Executive 0-2 Yrs Gurugram, Jaipur, Kolkata Posted 26 days ago",
+      "found_at": "2026-12-22T11:57:01.207Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Customer Care Executive",
+      "url": "https://www.naukri.com/job-listings-customer-care-executive-teleperformance-global-business-private-limited-kolkata-gurugram-jaipur-0-to-2-years-281026925095"
+    },
+    {
+      "company": "",
+      "description": "Customer Service Executive 1-6 Yrs Gurugram, New Delhi, Noida Posted 19 days ago",
+      "found_at": "2026-12-22T11:57:01.207Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Customer Service Executive",
+      "url": "https://www.naukri.com/job-listings-customer-service-executive-tp-noida-new-delhi-gurugram-1-to-6-years-031226025755"
+    },
+    {
+      "company": "",
+      "description": "Manual Tester | Churchgate | CMSS Cyber Managers Software S... 2.747 reviews Mumbai Suburban Posted 4 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Tester | Churchgate | CMSS",
+      "url": "https://www.naukri.com/job-listings-manual-tester-churchgate-cmss-cyber-managers-software-services-mumbai-suburban-1-to-5-years-171226038935"
+    },
+    {
+      "company": "",
+      "description": "Manual Tester Jio Blackrock Broking Private Ltd2.610 reviews Mumbai(Worli) Manual Manual testing Manual QA Software testing Quality assurance QA Manual Posted 13 days ago",
+      "found_at": "2026-12-22T11:57:47.062Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Tester",
+      "url": "https://www.naukri.com/job-listings-manual-tester-jio-blackrock-broking-private-ltd-mumbai-6-to-11-years-131126030742"
+    },
+    {
+      "company": "",
+      "description": "Manual Tester Kaji Infotech 2.710 reviews Hyderabad Posted 8 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Tester",
+      "url": "https://www.naukri.com/job-listings-manual-tester-kaji-infotech-hyderabad-3-to-5-years-141226003118"
+    },
+    {
+      "company": "",
+      "description": "Quality Analyst Flydocs India 3.190 reviews Noida Posted 6 days ago",
+      "found_at": "2026-12-22T11:57:47.063Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Analyst",
+      "url": "https://www.naukri.com/job-listings-quality-analyst-flydocs-noida-1-to-3-years-161226502057"
+    },
+    {
+      "company": "",
+      "description": "Test Engineer QKTech 3.21752 reviews New Delhi Posted 7 days ago",
+      "found_at": "2026-12-22T11:57:47.063Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Test Engineer",
+      "url": "https://www.naukri.com/job-listings-test-engineer-qualitykiosk-new-delhi-1-to-3-years-141226504383"
+    },
+    {
+      "company": "",
+      "description": "Quality Assurance Engineer Laxmo Polyflex Industries Bharuch Posted 4 days ago",
+      "found_at": "2026-12-22T11:57:47.063Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Assurance Engineer",
+      "url": "https://www.naukri.com/job-listings-quality-assurance-engineer-laxmo-polyflex-industries-bharuch-2-to-4-years-181226501781"
+    },
+    {
+      "company": "",
+      "description": "Android , iPhone , QA Testing Ideavate Solutions 3.313 reviews Indore Posted 13 days ago",
+      "found_at": "2026-12-22T11:57:47.063Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Android , iPhone , QA Testing",
+      "url": "https://www.naukri.com/job-listings-android-iphone-qa-testing-ideavate-solutions-pvt-ltd-indore-2-to-4-years-091226500154"
+    },
+    {
+      "company": "",
+      "description": "Software Engineer II Insurity 3.820 reviews Noida Posted 1 day ago",
+      "found_at": "2026-12-22T12:01:19.686Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Engineer II",
+      "url": "https://www.naukri.com/job-listings-software-engineer-ii-insurity-noida-4-to-6-years-211226505178"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer / Automation Tester Maydiv Infotech Faridabad Posted 1 day ago",
+      "found_at": "2026-12-22T12:01:19.686Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer / Automation Tester",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-automation-tester-maydiv-infotech-faridabad-3-to-8-years-211226501913"
+    },
+    {
+      "company": "",
+      "description": "Sr Lead Validation Engineer Kinara.ai 3.07 reviews Noida Posted 4 days ago",
+      "found_at": "2026-12-22T12:01:19.686Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Sr Lead Validation Engineer",
+      "url": "https://www.naukri.com/job-listings-sr-lead-validation-engineer-kinara-inc-noida-3-to-5-years-181226502508"
+    },
+    {
+      "company": "",
+      "description": "Java Selenium - Professional Clifyx Technology 3.038 reviews Mumbai Posted 1 day ago",
+      "found_at": "2026-12-22T12:01:19.686Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Java Selenium - Professional",
+      "url": "https://www.naukri.com/job-listings-java-selenium-professional-clifyx-technology-mumbai-2-to-5-years-211226501061"
+    },
+    {
+      "company": "",
+      "description": "Automation Engineer 3-6 Yrs Hybrid - Gurugram Posted 14 days ago",
+      "found_at": "2026-12-22T12:05:37.220Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Automation Engineer",
+      "url": "https://www.naukri.com/job-listings-automation-engineer-happiest-minds-technologies-gurugram-3-to-6-years-081226005390"
+    },
+    {
+      "company": "",
+      "description": "SENIOR ENGINEER - Python 3-5 Yrs Noida Posted 11 days ago",
+      "found_at": "2026-12-22T12:05:37.220Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "SENIOR ENGINEER - Python",
+      "url": "https://www.naukri.com/job-listings-senior-engineer-python-happiest-minds-technologies-noida-3-to-5-years-111226025715"
+    },
+    {
+      "company": "",
+      "description": "SENIOR SOFTWARE ENGINEER - Gaming Backend & Services 3-5 Yrs Noida Posted 12 days ago",
+      "found_at": "2026-12-22T12:05:37.220Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "SENIOR SOFTWARE ENGINEER - Gaming Backend & Services",
+      "url": "https://www.naukri.com/job-listings-senior-software-engineer-gaming-backend-services-happiest-minds-technologies-noida-3-to-5-years-091226056942"
+    },
+    {
+      "company": "",
+      "description": "Software Test Engineer Ness Digital Engineering3.1815 reviews Hybrid - Hyderabad Automation UI DBMS Python Software testing Pytest API Testing Framework Posted 28 days ago",
+      "found_at": "2026-12-22T12:05:50.555Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Test Engineer",
+      "url": "https://www.naukri.com/job-listings-software-test-engineer-ness-digital-engineering-hyderabad-6-to-11-years-231126025574"
+    },
+    {
+      "company": "",
+      "description": "Test Engineer CGI3.96438 reviews Hybrid - Hyderabad, Chennai, Bengaluru Automation Manual testing Manual Test engineering Java API Testing Software testing Automation testing Posted 13 days ago",
+      "found_at": "2026-12-22T12:05:50.555Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Test Engineer",
+      "url": "https://www.naukri.com/job-listings-test-engineer-cgi-hyderabad-chennai-bengaluru-6-to-8-years-091226028862"
+    },
+    {
+      "company": "",
+      "description": "Manual Test Engineer (Web and API Testing Fastenal2.784 reviews Bengaluru Web testing Box Regression Rest API Testing Manual testing Manual Web technologies Functional testing Posted 28 days ago",
+      "found_at": "2026-12-22T12:05:50.555Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Test Engineer (Web and API Testing",
+      "url": "https://www.naukri.com/job-listings-manual-test-engineer-web-and-api-testing-fastenal-bengaluru-3-to-6-years-291225026713"
+    },
+    {
+      "company": "",
+      "description": "Qa Engineer Synkcode3.644 reviews Hybrid - Pune, Ahmedabad, Bengaluru Application testing Application Web application testing DBMS Mobile applications Quality assurance Web services Web services testing Posted 21 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-synkcode-pune-ahmedabad-bengaluru-3-to-8-years-011226000387"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer (Manual+DB+API) Quinstreet Software India 3.467 reviews Pune Posted 19 days ago",
+      "found_at": "2026-12-22T12:05:50.555Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer (Manual+DB+API)",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-manual-db-api-quinstreet-software-india-pune-4-to-6-years-031226023707"
+    },
+    {
+      "company": "",
+      "description": "Test Engineer Marlabs 3.6727 reviews Hybrid - Pune, Mysuru, Bengaluru Posted 28 days ago",
+      "found_at": "2026-12-22T12:05:50.555Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Test Engineer",
+      "url": "https://www.naukri.com/job-listings-test-engineer-marlabs-mysuru-pune-bengaluru-4-to-6-years-241126018560"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer - Functional & Security Testing National%20institute%20fo... 3.7356 reviews New Delhi Posted 19 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer - Functional & Security Testing",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-functional-security-testing-national-institute-for-smart-government-new-delhi-3-to-5-years-031226500641"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer Havells 3.95667 reviews Tumakuru Posted few hours ago",
+      "found_at": "2026-12-22T12:07:02.699Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-havells-tumakuru-3-to-8-years-160926016235"
+    },
+    {
+      "company": "",
+      "description": "Senior Qa Engineer SRS Live Technologies 3.843 reviews Delhi / NCR Posted few hours ago",
+      "found_at": "2026-12-22T12:07:02.699Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-senior-qa-engineer-srs-live-technologies-delhi-ncr-7-to-10-years-221226016355"
+    },
+    {
+      "company": "",
+      "description": "Quality Engineer Net Connect 2.9740 reviews Gurugram Posted 13 days ago",
+      "found_at": "2026-12-22T12:07:02.699Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Engineer",
+      "url": "https://www.naukri.com/job-listings-quality-engineer-net-connect-gurugram-5-to-6-years-091226031185"
+    },
+    {
+      "company": "",
+      "description": "Payment domain testing - Professional Clifyx Technology 3.038 reviews Mumbai Posted 1 day ago",
+      "found_at": "2026-12-22T12:07:02.699Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Payment domain testing - Professional",
+      "url": "https://www.naukri.com/job-listings-domain-testing-professional-clifyx-technology-mumbai-2-to-5-years-211226501284"
+    },
+    {
+      "company": "",
+      "description": "Qa Engineer Amantya Technologies3.7330 reviews Gurugram, New Delhi, Noida SQL Regression testing Smoke testing Cypress Test cases Browsing Test case design Quality assurance Posted 20 days ago",
+      "found_at": "2026-12-22T12:08:27.217Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-amantya-technologies-noida-new-delhi-gurugram-5-to-8-years-021226022861"
+    },
+    {
+      "company": "",
+      "description": "Senior Qa Engineer Appsierra Solutions4.3214 reviews Remote DBMS Database testing Automation testing Automation Software quality assurance Senior QA Quality assurance Assurance Posted 1 day ago",
+      "found_at": "2026-12-22T12:08:27.217Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-senior-qa-engineer-appsierra-solutions-noida-2-to-6-years-211226010527"
+    },
+    {
+      "company": "",
+      "description": "Qa Engineer Anita Gas Service & Evita Home Appliances Virar Manual Testing Github Playwright Appium JIRA Bugzilla web & android testing QA Testing Cypress Automation Testing Selenium Quality Assurance Engineering Azure DevOps Web technologies Android Testing Quality Automation Posted 1 day ago",
+      "found_at": "2026-12-22T12:08:27.217Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-anita-gas-service-evita-home-appliances-virar-2-to-3-years-061026019391"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer Amantya Technologies 3.7330 reviews Gurugram Posted 22 days ago",
+      "found_at": "2026-12-22T12:08:27.217Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-amantya-technologies-gurugram-2-to-4-years-301126003691"
+    },
+    {
+      "company": "",
+      "description": "Software Tester Leading Client Posted by Hindco Recruitment Consul... Noida Posted 24 days ago",
+      "found_at": "2026-12-22T12:08:27.217Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Tester",
+      "url": "https://www.naukri.com/job-listings-software-tester-hindco-recruitment-consultants-noida-2-to-7-years-271126949288"
+    },
+    {
+      "company": "",
+      "description": "Software Tester Leading Client Posted by Hindco Recruitment Consul... Gurugram Posted 25 days ago",
+      "found_at": "2026-12-22T12:08:27.217Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Tester",
+      "url": "https://www.naukri.com/job-listings-software-tester-hindco-recruitment-consultants-gurugram-2-to-7-years-271126945866"
+    },
+    {
+      "company": "",
+      "description": "Manual Test Engineer Tech Mahindra3.251189 reviews Ahmedabad Manual QA Test engineering Software testing Functional testing Functional Manual testing Manual functional testing Quality assurance Posted 22 days ago",
+      "found_at": "2026-12-22T12:21:53.823Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Test Engineer",
+      "url": "https://www.naukri.com/job-listings-manual-test-engineer-tech-mahindra-ahmedabad-2-to-5-years-301126006606"
+    },
+    {
+      "company": "",
+      "description": "Qa Manual Test Engineer Vvdn Technologies 3.6 3690 Reviews 5-10 Yrs 5-14 Lacs PA Gurugram Key Responsibilities & Required Skills: . Hands-on experience in manual testing within ... Software testingHardwareQuality assuranceHealthcareDevice testingPerformance testingPerformanceDevices 3 weeks ago Save",
+      "found_at": "2026-12-23T03:48:05.721Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Qa Manual Test Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-manual-test-engineer-vvdn-technologies-gurugram-5-to-10-years-301126002650"
+    },
+    {
+      "company": "",
+      "description": "Senior Test Engineer NEC Corporation 4.01810 reviews Hybrid - Noida Sanity testing Manual testing SDLC Senior Software testing Regression Sanity STLC Posted 5 days ago",
+      "found_at": "2026-12-22T12:21:53.824Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior Test Engineer",
+      "url": "https://www.naukri.com/job-listings-senior-test-engineer-nec-corporation-noida-3-to-4-years-171226011568"
+    },
+    {
+      "company": "",
+      "description": "Test Engineer Tata Consultancy Services3.2132487 reviews New Delhi, Noida, Ghaziabad Defect tracking Test engineering Java Selenium Quality assurance Test scenarios Rest JIRA Case Posted 28 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Test Engineer",
+      "url": "https://www.naukri.com/job-listings-test-engineer-tata-consultancy-services-noida-ghaziabad-new-delhi-4-to-7-years-241126013390"
+    },
+    {
+      "company": "",
+      "description": "Quality Assurance Developer Net Connect 2.9740 reviews Noida Posted 14 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Assurance Developer",
+      "url": "https://www.naukri.com/job-listings-quality-assurance-developer-net-connect-noida-6-to-9-years-081226053344"
+    },
+    {
+      "company": "",
+      "description": "Oracle SCM OM Functional Tester MANEVA CONSULTING PRIVATE... Posted by Maneva Consulting Ghaziabad Posted 21 days ago",
+      "found_at": "2026-12-22T12:21:53.824Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Oracle SCM OM Functional Tester",
+      "url": "https://www.naukri.com/job-listings-oracle-scm-om-functional-tester-maneva-consulting-ghaziabad-6-to-11-years-301126931580"
+    },
+    {
+      "company": "",
+      "description": "Quality Engineer-Packages Leading Client Posted by Staffing Services Bengaluru Posted 4 days ago",
+      "found_at": "2026-12-22T12:21:53.824Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Engineer-Packages",
+      "url": "https://www.naukri.com/job-listings-quality-engineer-packages-staffing-services-india-bengaluru-6-to-7-years-181226920763"
+    },
+    {
+      "company": "",
+      "description": "Quality Engineer-Automation IBM 3.829681 reviews Gurugram Posted 5 days ago",
+      "found_at": "2026-12-22T12:21:53.824Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Engineer-Automation",
+      "url": "https://www.naukri.com/job-listings-quality-engineer-automation-ibm-india-pvt-limited-gurugram-7-to-9-years-171226919662"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer ONDC (API & Automation Testing) ZettaMine Labs Posted by Zettamine Labs New Delhi, Delhi / NCR Posted 18 days ago",
+      "found_at": "2026-12-22T12:21:53.824Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer ONDC (API & Automation Testing)",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-ondc-api-automation-testing-zettamine-labs-new-delhi-delhi-ncr-5-to-7-years-041226018706"
+    },
+    {
+      "company": "",
+      "description": "Axiom Tester Luxoft3.5976 reviews Pune Manual testing Application Mobile testing Reporting Mobile Automation Testing Web application testing Black Box Case Posted 22 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Axiom Tester",
+      "url": "https://www.naukri.com/job-listings-axiom-tester-luxoft-india-llp-pune-5-to-5-years-031126912964"
+    },
+    {
+      "company": "",
+      "description": "Sofatware Tester Sparken It Solutions2.242 reviews Pune(Sinhgad Road) Software testing SQL Functional Functional testing Manual functional testing API Testing API Manual Posted 21 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Sofatware Tester",
+      "url": "https://www.naukri.com/job-listings-sofatware-tester-sparken-it-solutions-pune-3-to-5-years-011226025574"
+    },
+    {
+      "company": "",
+      "description": "Quality Engineer (Tester, Manual) Accenture3.787047 reviews Bengaluru Quality engineering Defect tracking Quality Automation Functional testing Functional Analytics Software testing Posted 7 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Engineer (Tester, Manual)",
+      "url": "https://www.naukri.com/job-listings-quality-engineer-tester-manual-accenture-solutions-pvt-ltd-bengaluru-2-to-7-years-151226923348"
+    },
+    {
+      "company": "",
+      "description": "Accessibility QA Symb Technologies 3.157 reviews Noida Posted 11 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Accessibility QA",
+      "url": "https://www.naukri.com/job-listings-accessibility-qa-symb-technologies-noida-3-to-5-years-111226500162"
+    },
+    {
+      "company": "",
+      "description": "Senior Quality Engineer Pelocal 3.542 reviews Noida Posted 15 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior Quality Engineer",
+      "url": "https://www.naukri.com/job-listings-senior-quality-engineer-pelocal-fintech-noida-3-to-5-years-071226500510"
+    },
+    {
+      "company": "",
+      "description": "Quality Assurance Engineer Innefu Labs 3.7114 reviews New Delhi Posted 19 days ago",
+      "found_at": "2026-12-22T12:22:15.100Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Assurance Engineer",
+      "url": "https://www.naukri.com/job-listings-quality-assurance-engineer-innefu-labs-new-delhi-5-to-10-years-031226500902"
+    },
+    {
+      "company": "",
+      "description": "Quality Assurance and Automation Engineer Paxcom India3.195 reviews Gurugram, Chandigarh(Mohali) Posted 12 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Assurance and Automation Engineer",
+      "url": "https://www.naukri.com/job-listings-quality-assurance-and-automation-engineer-paxcom-india-chandigarh-gurugram-3-to-5-years-091226052457"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer Sobha llc3.6342 reviews Hyderabad Web testing Postman Automation QA testing SQL Web technologies Performance testing Mobile testing Posted 29 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-sobha-llc-hyderabad-4-to-8-years-231126009108"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer Projectsforce India3.632 reviews Indore Functional SDLC Automation testing API JMeter SOAP Framework Automation Framework Posted 5 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-projectsforce-india-indore-5-to-7-years-071226027464"
+    },
+    {
+      "company": "",
+      "description": "QA Manual Test Lead Smart Energy Water2.4246 reviews Noida, Greater Noida, Delhi / NCR Regression Testing Database Testing Manual Testing API Testing Mobile Testing SOAP UI Software Testing Test Estimation Testrail Risk Based Testing JIRA SAP Testing Defect Management Postman API Test Execution Integration Testing MongoDB Test Scenarios Web Testing SAP Posted 13 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Manual Test Lead",
+      "url": "https://www.naukri.com/job-listings-qa-manual-test-lead-smart-energy-water-noida-greater-noida-delhi-ncr-6-to-9-years-120826020030"
+    },
+    {
+      "company": "",
+      "description": "Qa Engineer Rhysley3.1197 reviews New Delhi(Mohan Co operative) QA testing Automation testing Automation Manual testing API Testing Quality assurance Software testing Selenium Posted 6 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-rhysley-new-delhi-5-to-9-years-161226027425"
+    },
+    {
+      "company": "",
+      "description": "Writer Aspire Square 1.78 reviews Ahmedabad Posted 12 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Writer",
+      "url": "https://www.naukri.com/job-listings-writer-aspire-square-private-limited-ahmedabad-4-to-9-years-101226501860"
+    },
+    {
+      "company": "",
+      "description": "Custom Software Engineer Accenture 3.787047 reviews Chennai Posted 13 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Custom Software Engineer",
+      "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-chennai-3-to-8-years-091226917849"
+    },
+    {
+      "company": "",
+      "description": "Senior Qa Engineer Vlink 3.6196 reviews Gurugram Posted 28 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-senior-qa-engineer-vlink-gurugram-6-to-8-years-241126018951"
+    },
+    {
+      "company": "",
+      "description": "Quality Assurance Engineer Dataconsol Hyderabad 4.010 reviews Gurugram Posted 18 days ago",
+      "found_at": "2026-12-22T12:22:37.822Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Assurance Engineer",
+      "url": "https://www.naukri.com/job-listings-quality-assurance-engineer-data-consol-private-limited-gurugram-5-to-9-years-041226501078"
+    },
+    {
+      "company": "",
+      "description": "Qa Engineer Sntg It Services1.63 reviews Ahmedabad Bug life cycle Quality assurance engineering Manual testing Quality assurance White box Application Mobile Automation Testing Web application testing Posted 24 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Qa Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-sntg-it-services-ahmedabad-3-to-6-years-281126008156"
+    },
+    {
+      "company": "",
+      "description": "Software Tester Vega6 Webware Technologies3.927 reviews Noida(Sector 63) Software Software testing API Testing Testing tools Manual testing Manual Debugging Tools Posted 12 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Tester",
+      "url": "https://www.naukri.com/job-listings-software-tester-vega6-webware-technologies-noida-1-to-6-years-261126027985"
+    },
+    {
+      "company": "",
+      "description": "Senior Software Tester - Manual & Automation Trawex Technologies4.5177 reviews Remote Application testing Reporting Test cases Application Web application testing Mobile applications Quality Quality assurance Posted 20 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior Software Tester - Manual & Automation",
+      "url": "https://www.naukri.com/job-listings-senior-software-tester-manual-automation-trawex-technologies-bengaluru-2-to-5-years-011226030359"
+    },
+    {
+      "company": "",
+      "description": "Tester / Quality Analyst Jharkhand IT Solutions 2.910 reviews Ranchi Posted 15 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Tester / Quality Analyst",
+      "url": "https://www.naukri.com/job-listings-tester-quality-analyst-jharkhand-it-solutions-ranchi-5-to-10-years-071226503230"
+    },
+    {
+      "company": "",
+      "description": "Quality Assurance Engineer Dataconsol Hyderabad 4.010 reviews Noida Posted 19 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Assurance Engineer",
+      "url": "https://www.naukri.com/job-listings-quality-assurance-engineer-data-consol-private-limited-noida-5-to-9-years-031226504333"
+    },
+    {
+      "company": "",
+      "description": "Sr Principal Engineer - Functional Validation Kinara.ai 3.07 reviews Noida Posted 4 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Sr Principal Engineer - Functional Validation",
+      "url": "https://www.naukri.com/job-listings-sr-principal-engineer-functional-validation-kinara-inc-noida-5-to-10-years-181226501363"
+    },
+    {
+      "company": "",
+      "description": "SDET Crestech Software Systems 3.3120 reviews Noida Posted 12 days ago",
+      "found_at": "2026-12-22T12:22:57.752Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "SDET",
+      "url": "https://www.naukri.com/job-listings-sdet-crestech-software-systems-pvt-ltd-noida-4-to-6-years-101226503242"
+    },
+    {
+      "company": "",
+      "description": "Manual Test Engineer Expleo3.61536 reviews Navi Mumbai, Mumbai (All Areas) Testing Life Cycle Manual testing Origination Origin Loan Origination System System Banking software Manual Posted 7 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Test Engineer",
+      "url": "https://www.naukri.com/job-listings-manual-test-engineer-expleo-navi-mumbai-mumbai-all-areas-3-to-5-years-130726002403"
+    },
+    {
+      "company": "",
+      "description": "Manual Tester Neoquant Solutions3.372 reviews Mumbai Selenium Java QA testing Manual testing API Management JIRA SQL Query Posted 6 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Tester",
+      "url": "https://www.naukri.com/job-listings-manual-tester-neoquant-solutions-mumbai-0-to-4-years-291225017202"
+    },
+    {
+      "company": "",
+      "description": "Software Testing Executive The Chennai Silks (TCS)3.7221 reviews Coimbatore(Gandhipuram) Web testing Application Selenium Automation Manual testing Manual Web application Web technologies Posted 12 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Testing Executive",
+      "url": "https://www.naukri.com/job-listings-software-testing-executive-the-chennai-silks-tcs-coimbatore-1-to-3-years-091226056636"
+    },
+    {
+      "company": "",
+      "description": "Manual Test Engineer- Cheque Truncation System (CTS) 3i Infotech 3.42782 reviews Navi Mumbai Posted 7 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Manual Test Engineer- Cheque Truncation System (CTS)",
+      "url": "https://www.naukri.com/job-listings-manual-test-engineer-cheque-truncation-system-cts-3i-infotech-navi-mumbai-3-to-5-years-151226026435"
+    },
+    {
+      "company": "",
+      "description": "Software Tester EC Council 3.7575 reviews Mumbai Suburban, Hyderabad Posted 6 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Tester",
+      "url": "https://www.naukri.com/job-listings-software-tester-ec-council-mumbai-suburban-hyderabad-3-to-5-years-270726023519"
+    },
+    {
+      "company": "",
+      "description": "Immediate - 15 Days General Insurance Manual Test Engineer JCX Solutions 4.27 reviews Mumbai Posted 5 days ago",
+      "found_at": "2026-12-22T12:23:23.183Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Immediate - 15 Days General Insurance Manual Test Engineer",
+      "url": "https://www.naukri.com/job-listings-immediate-15-days-general-insurance-manual-test-engineer-jcx-solutions-mumbai-1-to-5-years-161226041823"
+    },
+    {
+      "company": "",
+      "description": "Senior AI Data Engineer 4-8 Yrs Hybrid - Hyderabad, Bengaluru Posted just now",
+      "found_at": "2026-12-22T12:23:49.204Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Senior AI Data Engineer",
+      "url": "https://www.naukri.com/job-listings-senior-ai-data-engineer-virtusa-hyderabad-bengaluru-4-to-8-years-221226025738"
+    },
+    {
+      "company": "",
+      "description": "GenAI Engineer 7-19 Yrs Pune, Chennai, Bengaluru Posted 6 days ago",
+      "found_at": "2026-12-22T12:23:49.204Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "GenAI Engineer",
+      "url": "https://www.naukri.com/job-listings-genai-engineer-virtusa-pune-chennai-bengaluru-7-to-19-years-151226038175"
+    },
+    {
+      "company": "",
+      "description": "ETL Architect 9-14 Yrs Hybrid - Gurugram, Pune, Bengaluru Posted 5 days ago",
+      "found_at": "2026-12-22T12:23:49.204Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "ETL Architect",
+      "url": "https://www.naukri.com/job-listings-etl-architect-virtusa-pune-gurugram-bengaluru-9-to-14-years-161226041358"
+    },
+    {
+      "company": "",
+      "description": "Software Test Engineer Scout Incorporation 1-5 Yrs Hybrid - Noida, Delhi / NCR Eligible participants may get access to exclusive interview opportunities with Geeksfor... Web technologiesWeb application testingAndroid TestingSoftwareWeb testingQualityWeb applicationQA testing 1 day ago Save",
+      "found_at": "2026-12-23T03:48:03.133Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Software Test Engineer",
+      "url": "https://www.naukri.com/job-listings-software-test-engineer-scout-incorporation-noida-delhi-ncr-1-to-5-years-221226027794"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer Cubastion Consulting 3.4 261 Reviews 2-7 Yrs Gurugram Gurgaon (travel readiness outside home residence is important) Role Summary: EXPERIENCE Manual testingManager Quality AssuranceTest scriptsConsultingIntegration testingAgileTest casessoftware quality 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:05.721Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-cubastion-consulting-gurugram-2-to-7-years-030926502819"
+    },
+    {
+      "company": "",
+      "description": "QA Engineer Impronics Technologies 5-10 Yrs Gurugram Experience with Fiddler or Postman . Must be able to write SQL Queries . Comprehensive ... QAManual testingManager Quality AssuranceRDBMSPerformance testingAgileSeleniumTest cases 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:05.721Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "QA Engineer",
+      "url": "https://www.naukri.com/job-listings-qa-engineer-impronics-technologies-gurugram-5-to-10-years-200325507772"
+    },
+    {
+      "company": "",
+      "description": "Dot NET Tester Squircle IT 5-8 Yrs Gurugram Detailed JD . Good experience in testing dotNet C# Applications . Well versed with Test... Analytical skillsAutomation testingUsageManual testingTesting toolsSeleniumTest casesQTP 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:05.721Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Dot NET Tester",
+      "url": "https://www.naukri.com/job-listings-dot-net-tester-squircle-it-consulting-services-pvt-ltd-gurugram-5-to-8-years-140126502520"
+    },
+    {
+      "company": "",
+      "description": "Dot NET Tester Squircle IT 5-8 Yrs Gurugram Good experience in testing dotNET C# Applications . Well versed with Testing / QA conce... Automation testingManual testingTesting toolsSeleniumTest cases.NetQTPTroubleshooting 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:05.721Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Dot NET Tester",
+      "url": "https://www.naukri.com/job-listings-dot-net-tester-squircle-it-consulting-services-pvt-ltd-gurugram-5-to-8-years-140126502540"
+    },
+    {
+      "company": "",
+      "description": "Data Engineer Dash Dynamic 3.4 4 Reviews 3-7 Yrs New Delhi Design and develop scalable data pipelines using various technologies. Collaborate... QualityInterpersonal skillsLanguagesInterpersonalInterpersonal SkillNoSQL DatabaseSparkCommunication skills 1 day ago Save",
+      "found_at": "2026-12-23T03:48:08.158Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Data Engineer",
+      "url": "https://www.naukri.com/job-listings-data-engineer-dash-dynamic-pvt-ltd-new-delhi-3-to-7-years-221226503503"
+    },
+    {
+      "company": "",
+      "description": "Lead Validation Executive Vcare Call Centers India 3.3 241 Reviews 2-7 Yrs Noida(Sector 63) Graduate in any disciplineConfident freshers with excellent communication skills may al... OutboundLead qualificationCallingOutbound salesManagementGenerationSales lead generationLead management 1 day ago Save",
+      "found_at": "2026-12-23T03:48:08.158Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Lead Validation Executive",
+      "url": "https://www.naukri.com/job-listings-lead-validation-executive-vcare-call-centers-india-pvt-ltd-noida-2-to-7-years-221226032004"
+    },
+    {
+      "company": "",
+      "description": "E-commerce Operations Manager Logic Etail Pvt Ltd 3-8 Yrs 3.25-3.75 Lacs PA Gurugram(Hero Honda Chowk) Supervise a team of 6 8 packers, pickers and helpers: daily work allocation, shift plan... ManagementOperationsWarehouseWMSWarehouse managementE-commerceWarehouse operationsMarket Place 1 day ago Save",
+      "found_at": "2026-12-23T03:48:05.824Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "E-commerce Operations Manager",
+      "url": "https://www.naukri.com/job-listings-e-commerce-operations-manager-logic-etail-pvt-ltd-gurugram-3-to-8-years-221226025261"
+    },
+    {
+      "company": "",
+      "description": "Inbound Operations Warehouse Executive (Third Party) Puma 4.1 1017 Reviews 3-6 Yrs Gurugram(Luhari) perform count & visual checks (damage, seal integrity, batch / lot, MRP, expiry / FEFO)... LogisticsInboundWarehouse operationsQuality assuranceWMSAssuranceQuality checkControl 1 day ago Save",
+      "found_at": "2026-12-23T03:48:05.825Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Inbound Operations Warehouse Executive (Third Party)",
+      "url": "https://www.naukri.com/job-listings-inbound-operations-warehouse-executive-third-party-puma-gurugram-3-to-6-years-100226011093"
+    },
+    {
+      "company": "",
+      "description": "Quality Analyst Cloud Analogy 2.7 5 Reviews 3-5 Yrs Noida Excellent analytical and problem-solving skills with attention to detail. . Ability to ... quality controlsoftware testingregression testingautomation testingmanual testingquality analysisdefect reportingfunctional testing 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:08.064Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Analyst",
+      "url": "https://www.naukri.com/job-listings-quality-analyst-cloud-analogy-noida-3-to-5-years-220426501463"
+    },
+    {
+      "company": "",
+      "description": "Quality Analyst - International TP 3.6 46124 Reviews 3-8 Yrs Noida Disclaimer: This job description has been sourced from a public domain and may have bee... quality controlquality auditsoftware testingregression testingautomation testingmanual testingquality monitoringquality analysis 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:08.066Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Quality Analyst - International",
+      "url": "https://www.naukri.com/job-listings-quality-analyst-international-teleperformance-noida-3-to-8-years-180925503972"
+    },
+    {
+      "company": "",
+      "description": "Test Engineer DEKRA 3.9 42 Reviews 4-7 Yrs Faridabad Expertise in First level analysis of the logs reports generated by logging tools such a... Test engineeringSIPManual testingTest scenariosDebuggingRTCPQXDMQcat 3+ weeks ago Save",
+      "found_at": "2026-12-23T03:48:08.066Z",
+      "location": "",
+      "source": "Naukri",
+      "status": "Found",
+      "title": "Test Engineer",
+      "url": "https://www.naukri.com/job-listings-test-engineer-dekra-faridabad-4-to-7-years-150125501365"
     }
   ]
 }
