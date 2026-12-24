@@ -1,60 +1,14 @@
-# Daily automated job search
-name: Daily Job Search
+
+name: Schedule Test
 
 on:
   schedule:
-    - cron: "45 2 * * *"
-
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
-  push:
-    branches:
-      - main
-    paths:
-      - "site/naukri-jobs.json"
-
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 jobs:
-  search-and-deploy:
+  test:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Run job search
-        env:
-          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-        run: python scripts/job_finder.py
-
-      - name: Sync Naukri jobs
-        run: python scripts/naukri_alert_sync.py
-
-      - name: Save job results
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/jobs.json site/naukri-jobs.json
-          git diff --cached --quiet || git commit -m "Update daily job results"
-          git push
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-      - name: Deploy website
-        uses: actions/deploy-pages@v4
+      - name: Confirm scheduled execution
+        run: echo "Scheduler working at $(date -u)"
