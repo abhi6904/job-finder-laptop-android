@@ -106,6 +106,8 @@ select {
   margin: 10px 0;
 }
 
+.match-reason { font-size: 13px; color: #166534; margin: 4px 0 10px; }
+
 .description {
   font-size: 14px;
   line-height: 1.5;
@@ -185,7 +187,7 @@ footer {
        placeholder="Search title, company or location...">
 
 <select id="filter">
-  <option value="all">All jobs</option>
+  <option value="all">Matching jobs only</option>
   <option value="approved">Approved</option>
   <option value="manual">Manual apply needed</option>
   <option value="applied">Applied</option>
@@ -300,6 +302,87 @@ function makeButton(label, className, callback) {
   return button;
 }
 
+
+// Job matching rules based on the user's stated QA, WMS and support experience.
+const PREFERRED_LOCATIONS = [
+  "gurugram", "gurgaon", "delhi", "new delhi", "noida",
+  "greater noida", "faridabad", "ghaziabad", "delhi ncr"
+];
+
+const EXCLUDE_TERMS = [
+  /\b(ai scientist|data scientist|machine learning|deep learning)\b/i,
+  /\b(sales|account executive|business development|lead generation)\b/i,
+  /\b(logistics manager|deputy manager logistics|warehouse manager)\b/i,
+  /\b(support staff|office assistant|administrative assistant)\b/i,
+  /\b(hardware design|vlsi|embedded design|circuit design)\b/i,
+  /\b(java developer|python developer|frontend developer|backend developer|full stack developer)\b/i,
+  /\b(sdet|automation architect|test automation lead)\b/i
+];
+
+function locationMatches(location) {
+  const value = String(location || "").toLowerCase();
+  if (!value.trim()) return false;
+
+  if (/\b(remote|work from home|wfh)\b/i.test(value)) return true;
+
+  return PREFERRED_LOCATIONS.some(place => {
+    const escaped = place.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`(^|[^a-z])${escaped}([^a-z]|$)`, "i").test(value);
+  });
+}
+
+function classifyJob(job) {
+  const title = String(job.title || "");
+  const description = String(job.description || job.details || "");
+  const combined = `${title} ${description}`;
+  const titleLower = title.toLowerCase();
+
+  if (EXCLUDE_TERMS.some(pattern => pattern.test(title))) {
+    return { relevant: false, score: 0, reason: "Role does not match target profile" };
+  }
+
+  if (!locationMatches(job.location)) {
+    return { relevant: false, score: 0, reason: "Location is outside preferred area or missing" };
+  }
+
+  // Require the role title itself to align; a WMS mention in a sales/logistics
+  // description must not make that job appear as a QA match.
+  const titleRules = [
+    { pattern: /\b(manual\s+qa|manual\s+tester|manual\s+testing|qa\s+(engineer|analyst|tester)|quality\s+(assurance|analyst|engineer)|functional\s+tester|software\s+tester)\b/i, score: 90, reason: "Manual QA / functional testing" },
+    { pattern: /\b(wms|warehouse management)\b.*\b(validation|testing|tester|qa|quality)\b|\b(validation|testing|tester|qa|quality)\b.*\b(wms|warehouse management)\b/i, score: 95, reason: "WMS testing / validation" },
+    { pattern: /\b(robotics|robot|agv|amr)\b.*\b(test|testing|validation|deployment|commissioning|qa|engineer)\b|\b(test|testing|validation|deployment|commissioning|qa|engineer)\b.*\b(robotics|robot|agv|amr)\b/i, score: 90, reason: "Robotics / AGV / AMR validation" },
+    { pattern: /\b(application support|technical support|production support|product support)\b/i, score: 75, reason: "Application / technical support" },
+    { pattern: /\b(software test|system test|integration test|regression test|uat)\b/i, score: 85, reason: "Software testing" }
+  ];
+
+  for (const rule of titleRules) {
+    if (rule.pattern.test(title)) {
+      // Exclude automation-first titles even if they contain QA/testing terms.
+      if (/\b(automation|selenium|playwright|cypress)\b/i.test(title) &&
+          !/\b(manual|functional|wms|robotics|agv|amr)\b/i.test(title)) {
+        return { relevant: false, score: 0, reason: "Automation-heavy role" };
+      }
+      return { relevant: true, score: rule.score, reason: rule.reason };
+    }
+  }
+
+  // Some employers use generic titles. Only allow them when their descriptions
+  // clearly describe manual QA or WMS validation, not merely a keyword mention.
+  const hasManualTesting = /\b(manual testing|manual test cases|functional testing|regression testing|uat)\b/i.test(combined);
+  const hasWmsValidation = /\b(wms|warehouse management system)\b/i.test(combined) &&
+    /\b(validation|test cases|functional testing|regression testing)\b/i.test(combined);
+  if ((hasManualTesting || hasWmsValidation) &&
+      /\b(engineer|analyst|tester|quality|validation)\b/i.test(title)) {
+    return { relevant: true, score: 75, reason: "Relevant testing responsibilities" };
+  }
+
+  return { relevant: false, score: 0, reason: "Role does not match target profile" };
+}
+
+function getJobMatch(job) {
+  return classifyJob(job);
+}
+
 function render() {
   const query = document.getElementById("search")
     .value.toLowerCase();
@@ -318,7 +401,8 @@ function render() {
   const manual = Object.values(records)
     .filter(x => x.status === "manual").length;
 
-  document.getElementById("total").textContent = allJobs.length;
+  const matchingJobs = allJobs.filter(job => getJobMatch(job).relevant);
+  document.getElementById("total").textContent = matchingJobs.length;
   document.getElementById("approved").textContent = approved;
   document.getElementById("rejected").textContent = rejected;
   document.getElementById("applied").textContent = applied;
@@ -326,29 +410,23 @@ function render() {
 
   const filtered = allJobs.filter(job => {
     const record = getRecord(job.url);
+    const match = getJobMatch(job);
 
     const text = [
-      job.title,
-      job.company,
-      job.location,
-      job.description
+      job.title, job.company, job.location, job.description
     ].join(" ").toLowerCase();
 
     if (!text.includes(query)) return false;
 
-    if (filter === "approved")
-      return record.decision === "approved";
+    // Explicit status views preserve access to previously reviewed records,
+    // even if a job no longer passes today's matching rules.
+    if (filter === "approved") return record.decision === "approved";
+    if (filter === "manual") return record.status === "manual";
+    if (filter === "applied") return record.status === "applied";
+    if (filter === "rejected") return record.decision === "rejected";
 
-    if (filter === "manual")
-      return record.status === "manual";
-
-    if (filter === "applied")
-      return record.status === "applied";
-
-    if (filter === "rejected")
-      return record.decision === "rejected";
-
-    return record.decision !== "rejected";
+    // Default view shows only currently relevant, non-rejected jobs.
+    return match.relevant && record.decision !== "rejected";
   });
 
   const container = document.getElementById("jobs");
@@ -378,8 +456,12 @@ function render() {
 
     const score = document.createElement("span");
     score.className = "score";
-    score.textContent =
-      (job.match_score ?? 0) + "% keyword match";
+    const match = getJobMatch(job);
+    score.textContent = match.score + "% profile match";
+
+    const matchReason = document.createElement("p");
+    matchReason.className = "match-reason";
+    matchReason.textContent = match.reason;
 
     const description = document.createElement("p");
     description.className = "description";
@@ -403,6 +485,7 @@ function render() {
       title,
       meta,
       score,
+      matchReason,
       applicationType,
       description,
       status
@@ -534,8 +617,10 @@ async function loadJobs() {
       (publicData.updated_at || "N/A") +
       " · Naukri jobs: " +
       naukriJobs.length +
-      " · Total unique jobs: " +
-      allJobs.length;
+      " · Total collected: " +
+      allJobs.length +
+      " · Matching jobs: " +
+      allJobs.filter(job => getJobMatch(job).relevant).length;
 
     render();
 
